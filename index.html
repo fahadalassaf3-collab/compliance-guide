@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل الامتثال التفاعلي — الهيئة السعودية للمهندسين</title>
+    <meta name="description" content="دليل شامل لفهم متطلبات الامتثال في القطاع الهندسي وفقاً لنظام مزاولة المهن الهندسية - إعداد م. فهد العساف">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.9/babel.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Noto Sans Arabic', 'Segoe UI', sans-serif; }
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-thumb { background: #ccc; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel">
+        const { useState } = React;
+
+
+
+const G = "#415373";
+const GD = "#2a3650";
+const GL = "#f0f2f7";
+const GOLD = "#C5A028";
+const SCE_LOGO = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48c3ZnIGlkPSJhIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDkuOTYiIGhlaWdodD0iNDYuMDEiIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMTA5Ljk2IDQ2LjAxIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImIiIHgxPSIyNzYuMjUiIHkxPSItMzYyLjYzIiB4Mj0iMzQ1LjkzIiB5Mj0iLTM5MC45NiIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgtMjQyLjUyIC0zNTEuNjEpIHNjYWxlKDEgLTEpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMjIyZjQyIi8+PHN0b3Agb2Zmc2V0PSIuMzQiIHN0b3AtY29sb3I9IiMzMTQxNWMiLz48c3RvcCBvZmZzZXQ9Ii42NyIgc3RvcC1jb2xvcj0iIzNmNTM3MiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzIyMmY0MiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJjIiB4MT0iMzAyLjA2IiB5MT0iLTM2Ny4xMSIgeDI9IjMyOS41OSIgeTI9Ii0zNjcuMTEiIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTI0Mi41MiAtMzUxLjYxKSBzY2FsZSgxIC0xKSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzIyMmY0MiIvPjxzdG9wIG9mZnNldD0iLjM0IiBzdG9wLWNvbG9yPSIjMzE0MTVjIi8+PHN0b3Agb2Zmc2V0PSIuNjciIHN0b3AtY29sb3I9IiM0MDUzNzIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyMjJmNDIiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iZCIgeDE9IjI4MC40NyIgeTE9Ii0zMjYuMDgiIHgyPSIzNjAuNzMiIHkyPSItMzYwLjU1IiBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKC0yNDIuNTIgLTM1MS42MSkgc2NhbGUoMSAtMSkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyMjJmNDIiLz48c3RvcCBvZmZzZXQ9Ii4zNCIgc3RvcC1jb2xvcj0iIzMxNDE1YyIvPjxzdG9wIG9mZnNldD0iLjY3IiBzdG9wLWNvbG9yPSIjM2Y1MzcyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMjIyZjQyIi8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9ImUiIGN4PSIzMzkuNSIgY3k9Ii0zNjcuMTEiIGZ4PSIzMzkuNSIgZnk9Ii0zNjcuMTEiIHI9IjUuMDgiIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTI0Mi41MiAtMzUxLjYxKSBzY2FsZSgxIC0xKSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2UzYWQ1NyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2Q3YTU1MiIvPjwvcmFkaWFsR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJmIiB4MT0iMjc5LjczIiB5MT0iLTM1NC4wOCIgeDI9IjM0OS40IiB5Mj0iLTM4Mi40MSIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgtMjQyLjUyIC0zNTEuNjEpIHNjYWxlKDEgLTEpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMjIyZjQyIi8+PHN0b3Agb2Zmc2V0PSIuMzQiIHN0b3AtY29sb3I9IiMzMTQxNWMiLz48c3RvcCBvZmZzZXQ9Ii42NyIgc3RvcC1jb2xvcj0iIzNmNTM3MiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzIyMmY0MiIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJnIiBjeD0iMTMuNzYiIGN5PSIyMi4wMiIgZng9IjEzLjc2IiBmeT0iMjIuMDIiIHI9IjguMDEiIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCA0NS44OSkgc2NhbGUoMSAtMSkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNlM2FkNTciLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNkN2E1NTIiLz48L3JhZGlhbEdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0iaCIgY3g9IjI1Ni41IiBjeT0iLTM2Mi4zNSIgZng9IjI1Ni41IiBmeT0iLTM2Mi4zNSIgcj0iOS42MiIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgtMjQyLjUyIC0zNTEuNjEpIHNjYWxlKDEgLTEpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZTNhZDU3Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZDdhNTUyIi8+PC9yYWRpYWxHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9ImkiIGN4PSIyNTYuNDMiIGN5PSItMzYyLjI3IiBmeD0iMjU2LjQzIiBmeT0iLTM2Mi4yNyIgcj0iOS42NyIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgtMjQyLjUyIC0zNTEuNjEpIHNjYWxlKDEgLTEpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZTNhZDU3Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZDdhNTUyIi8+PC9yYWRpYWxHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImoiIHgxPSIyNTcuOTMiIHkxPSItMzY3LjYzIiB4Mj0iMjUzLjQ4IiB5Mj0iLTM1Ni44NiIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgtMjQyLjUyIC0zNTEuNjEpIHNjYWxlKDEgLTEpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iayIgeDE9IjI0OS41MiIgeTE9Ii0zNzIuODUiIHgyPSIyNDYuMzQiIHkyPSItMzY1LjE0IiBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKC0yNDIuNTIgLTM1MS42MSkgc2NhbGUoMSAtMSkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGQ9Im0zNS42Niw0NC43NWMtLjE3LS4xLS4zNS0uMTYtLjU0LS4xOS0uNDItLjEtLjYzLS4yMi0uNjMtLjM2LDAtLjE5LjE2LS4yOS41LS4yOS4yNSwwLC41LjA1LjczLjE3LDAtLjE1LDAtLjMsMC0uNDUtLjIxLS4wNy0uNDQtLjEtLjY2LS4xLS4yMywwLS40Ni4wNC0uNjYuMTQtLjIuMTEtLjMzLjMzLS4zMi41NiwwLC4yMS4xLjQuMjcuNTEuMTMuMDYuMjYuMTEuNC4xNC4xNi4wNC4zMi4wOS40OC4xNS4xNi4wNy4yNC4xNS4yNC4yNCwwLC4yMy0uMTkuMzUtLjU2LjM1LS4zLDAtLjU5LS4wOS0uODMtLjI3LjAzLjE2LjA1LjMzLjA1LjUuMjYuMTEuNTQuMTYuODIuMTUuMjMuMDEuNDctLjA0LjY3LS4xNi4yLS4xMy4zMS0uMzYuMy0uNiwwLS4yLS4wOS0uMzgtLjI2LS40OVoiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBhdGggZD0ibTM3Ljk5LDQzLjU3bC0xLjE4LDIuMzZoLjQ3bC4yLS40M2gxLjM4bC4yMy40NmguNTRsLTEuMTUtMi4zOWgtLjQ5Wm0tLjMzLDEuNTZsLjUzLTEuMDcuNTIsMS4wN2gtMS4wNVoiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBhdGggZD0ibTQyLjQsNDQuODZjMCwuMTMsMCwuMjYsMCwuMzktLjAzLjEzLS4xMy4yMy0uMjUuMjgtLjA5LjA0LS4yLjA2LS4zLjA1LS4xNi4wMi0uMzItLjAzLS40NS0uMTMtLjExLS4xMi0uMTYtLjI4LS4xNS0uNDR2LTEuNDFoLS40OXYxLjQ3YzAsLjYyLjM1LjkzLDEuMDYuOTNzMS4wNS0uMzEsMS4wNS0uOTN2LTEuNDdoLS40NWwtLjAyLDEuMjZaIiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxwYXRoIGQ9Im00NS4yNSw0My42aC0xdjIuMzNoMS4wN2MuMzIuMDIuNjMtLjA4Ljg4LS4yOC4yNC0uMjIuMzYtLjU0LjM0LS44Ni4wMi0uMzMtLjExLS42Ni0uMzUtLjg5LS4yNi0uMjItLjYtLjMzLS45NC0uM1ptMCwxLjloLS41N3YtMS40NmguNTRjLjUxLDAsLjc2LjIyLjc2LjczLjA1LjM1LS4xOS42Ny0uNTQuNzMtLjA1LDAtLjEsMC0uMTUsMGgtLjA0WiIgc3R5bGU9ImZpbGw6IzM3NDc2MDsiLz48cmVjdCB4PSI0Ny43MiIgeT0iNDMuNiIgd2lkdGg9Ii40OSIgaGVpZ2h0PSIyLjMzIiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxwYXRoIGQ9Im01Miw0NS4zN2MtLjE3LS4xNy0uMjYtLjQxLS4yNS0uNjUsMC0uMjIuMDgtLjQzLjIzLS41OS4xNy0uMTUuMzktLjIyLjYxLS4yMS4yNywwLC41My4wNy43Ny4yLDAtLjEsMC0uMTksMC0uMjl2LS4xOGMtLjI2LS4wOC0uNTItLjEyLS43OS0uMTItLjM0LS4wMi0uNjcuMDktLjkzLjMxLS4yNS4yNC0uMzguNTctLjM2LjkxLDAsLjE3LjAzLjM0LjA5LjUuMi41MS43MS44MSwxLjI1Ljc1LjI3LjAxLjU0LS4wMy43OS0uMTMsMC0uMTcuMDItLjM0LjA2LS41LS4yNC4xNS0uNTIuMjMtLjguMjMtLjI1LjAyLS40OS0uMDYtLjY3LS4yM1oiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBhdGggZD0ibTU1LjcsNDMuNWMtLjMzLS4wMS0uNjUuMTEtLjg5LjM0LS40NC41Mi0uNDQsMS4yNywwLDEuNzkuNTEuNDYsMS4yNy40NiwxLjc4LDAsLjIzLS4yNC4zNC0uNTYuMzMtLjg5LjAxLS4zMy0uMS0uNjYtLjMzLS45LS4yNC0uMjMtLjU2LS4zNS0uODktLjM0Wm0uNTQsMS44Yy0uMjcuMy0uNzMuMzItMS4wMy4wNS0uMDItLjAyLS4wMy0uMDMtLjA1LS4wNS0uMTMtLjE2LS4yLS4zNi0uMTktLjU2LS4wMS0uMjEuMDYtLjQxLjE5LS41Ny4yOS0uMy43Ni0uMzEsMS4wNi0uMDIsMCwwLC4wMS4wMS4wMi4wMi4xMy4xNi4xOS4zNi4xOC41Ny4wMi4yMS0uMDUuNDItLjE4LjU5di0uMDNaIiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxwYXRoIGQ9Im01OS43OSw0NC44NmMuMDIuMTMuMDIuMjYsMCwuMzktLjAzLjEzLS4xMi4yMy0uMjQuMjgtLjEuMDQtLjIuMDUtLjMuMDUtLjE2LjAxLS4zMy0uMDMtLjQ2LS4xMy0uMTEtLjEyLS4xNi0uMjgtLjE1LS40NHYtMS40MWgtLjQ4djEuNDdjMCwuNjIuMzUuOTMsMS4wNS45M3MxLjA2LS4zMSwxLjA2LS45M3YtMS40N2gtLjQ1bC0uMDMsMS4yNloiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBvbHlnb24gcG9pbnRzPSI2My40OSA0NS4yNiA2Mi4wOCA0My42IDYxLjYxIDQzLjYgNjEuNjEgNDUuOTMgNjIuMDggNDUuOTMgNjIuMDggNDQuMjcgNjMuNDkgNDUuOTMgNjMuOTUgNDUuOTMgNjMuOTUgNDMuNiA2My40OSA0My42IDYzLjQ5IDQ1LjI2IiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxwYXRoIGQ9Im02NS45LDQ1LjM3Yy0uMTctLjE3LS4yNS0uNDEtLjI0LS42NS0uMDEtLjIyLjA3LS40My4yMi0uNTkuMTctLjE0LjM5LS4yMi42MS0uMjEuMjcsMCwuNTQuMDcuNzguMi0uMDEtLjEtLjAxLS4xOSwwLS4yOXYtLjE4Yy0uMjUtLjA5LS41Mi0uMTQtLjc5LS4xNS0uMzQtLjAxLS42Ny4xLS45My4zMS0uMjUuMjQtLjM4LjU3LS4zNi45MSwwLC4xNy4wMy4zNC4wOS41LjIuNTEuNzIuODIsMS4yNi43NS4yNywwLC41My0uMDQuNzgtLjEzLDAtLjE3LjAyLS4zNC4wNi0uNS0uMjQuMTUtLjUxLjIzLS43OS4yMy0uMjUuMDMtLjUtLjA0LS42OS0uMloiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHJlY3QgeD0iNjguNTQiIHk9IjQzLjYiIHdpZHRoPSIuNDkiIGhlaWdodD0iMi4zMyIgc3R5bGU9ImZpbGw6IzM3NDc2MDsiLz48cG9seWdvbiBwb2ludHM9IjcwLjg5IDQzLjYgNzAuNDEgNDMuNiA3MC40MSA0NS45MyA3Mi4wNiA0NS45MyA3Mi4wNiA0NS41IDcwLjg5IDQ1LjUgNzAuODkgNDMuNiIgc3R5bGU9ImZpbGw6IzM3NDc2MDsiLz48cGF0aCBkPSJtNzYuMTIsNDMuNWMtLjMzLS4wMS0uNjUuMTEtLjg5LjM0LS40NC41Mi0uNDQsMS4yNywwLDEuNzkuNTEuNDYsMS4yNy40NiwxLjc4LDAsLjIzLS4yNC4zNC0uNTYuMzMtLjg5LjAxLS4zMy0uMS0uNjYtLjMzLS45LS4yNC0uMjMtLjU2LS4zNS0uODktLjM0Wm0uNTQsMS44Yy0uMTMuMTYtLjMzLjI1LS41NC4yNC0uMjEsMC0uNDEtLjA4LS41NC0uMjQtLjEzLS4xNi0uMi0uMzYtLjE5LS41Ni0uMDEtLjIxLjA1LS40MS4xOC0uNTcuMTQtLjE2LjM0LS4yNC41NS0uMjMuMjEtLjAxLjQxLjA3LjU0LjIzLjEzLjE2LjE5LjM2LjE4LjU3LjAyLjIxLS4wNS40Mi0uMTguNTl2LS4wM1oiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBvbHlnb24gcG9pbnRzPSI3OC41NSA0NS45MyA3OS4wMyA0NS45MyA3OS4wMyA0NC45NSA3OS45NSA0NC45NSA3OS45NSA0NC41NiA3OS4wMyA0NC41NiA3OS4wMyA0NCA4MC4xMSA0NCA4MC4xMSA0My42IDc4LjU1IDQzLjYgNzguNTUgNDUuOTMiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBvbHlnb24gcG9pbnRzPSI4My42NCA0NC45IDg0LjU2IDQ0LjkgODQuNTYgNDQuNTEgODMuNjQgNDQuNTEgODMuNjQgNDMuOTggODQuNyA0My45OCA4NC43IDQzLjYgODMuMTUgNDMuNiA4My4xNSA0NS45MyA4NC43NiA0NS45MyA4NC43NiA0NS41NCA4My42NCA0NS41NCA4My42NCA0NC45IiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxwb2x5Z29uIHBvaW50cz0iODcuODggNDUuMjYgODYuNDcgNDMuNiA4NiA0My42IDg2IDQ1LjkzIDg2LjQ3IDQ1LjkzIDg2LjQ3IDQ0LjI3IDg3Ljg4IDQ1LjkzIDg4LjM0IDQ1LjkzIDg4LjM0IDQzLjYgODcuODggNDMuNiA4Ny44OCA0NS4yNiIgc3R5bGU9ImZpbGw6IzM3NDc2MDsiLz48cGF0aCBkPSJtOTAuOTksNDUuMThoLjV2LjMyYy0uMTcuMDYtLjM0LjA5LS41Mi4wOS0uMjQsMC0uNDctLjA3LS42NS0uMjItLjE4LS4xNi0uMjgtLjM5LS4yNy0uNjMtLjAyLS4yMy4wNi0uNDUuMjItLjYxLjE3LS4xNi40LS4yNC42My0uMjMuMzIuMDIuNjQuMTEuOTIuMjYtLjAxLS4xNi0uMDEtLjMxLDAtLjQ3LS4yOC0uMTItLjU4LS4xOC0uODgtLjE4LS4zNi0uMDItLjcxLjA5LTEsLjMxLS4yNi4yMy0uNDEuNTctLjM5LjkyLS4wMi4zNS4xMy42OS40LjkyLjI4LjIzLjY0LjM0LDEsLjMyLjM0LDAsLjY4LS4wNywxLS4ydi0xaC0uOTV2LjRaIiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxyZWN0IHg9IjkzLjIzIiB5PSI0My42IiB3aWR0aD0iLjQ5IiBoZWlnaHQ9IjIuMzMiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBvbHlnb24gcG9pbnRzPSI5Ni45NyA0NS4yNiA5NS41NiA0My42IDk1LjA5IDQzLjYgOTUuMDkgNDUuOTMgOTUuNTUgNDUuOTMgOTUuNTUgNDQuMjcgOTYuOTcgNDUuOTMgOTcuNDMgNDUuOTMgOTcuNDMgNDMuNiA5Ni45NyA0My42IDk2Ljk3IDQ1LjI2IiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxwb2x5Z29uIHBvaW50cz0iOTkuMjkgNDQuOSAxMDAuMjEgNDQuOSAxMDAuMjEgNDQuNTEgOTkuMjkgNDQuNTEgOTkuMjkgNDMuOTggMTAwLjM1IDQzLjk4IDEwMC4zNSA0My42IDk4LjggNDMuNiA5OC44IDQ1LjkzIDEwMC40MSA0NS45MyAxMDAuNDEgNDUuNTQgOTkuMjkgNDUuNTQgOTkuMjkgNDQuOSIgc3R5bGU9ImZpbGw6IzM3NDc2MDsiLz48cG9seWdvbiBwb2ludHM9IjEwMi4xNCA0NC45IDEwMy4wNiA0NC45IDEwMy4wNiA0NC41MSAxMDIuMTQgNDQuNTEgMTAyLjE0IDQzLjk4IDEwMy4yIDQzLjk4IDEwMy4yIDQzLjYgMTAxLjY2IDQzLjYgMTAxLjY2IDQ1LjkzIDEwMy4yNyA0NS45MyAxMDMuMjcgNDUuNTQgMTAyLjE0IDQ1LjU0IDEwMi4xNCA0NC45IiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxwYXRoIGQ9Im0xMDYuMzUsNDUuNDNjLS4wNS0uMTEtLjExLS4yMS0uMTgtLjMtLjA4LS4wOC0uMTgtLjE0LS4yOS0uMTguMzMtLjAyLjU5LS4zLjU3LS42MywwLDAsMC0uMDIsMC0uMDIuMDItLjIzLS4wOS0uNDUtLjI4LS41Ny0uMi0uMDktLjQzLS4xNC0uNjUtLjEzaC0xdjIuMzNoLjQ5di0uODdoLjI3Yy4wNy0uMDIuMTUtLjAyLjIyLDAsLjE1LjA2LjMzLjM1LjUzLjg0aC42MWMtLjA0LS4wNS0uMDctLjExLS4xLS4xNy0uMDctLjEtLjEzLS4yLS4xOS0uM1ptLS44NS0uNzNoLS41di0uN2guNTZjLjExLDAsLjIxLjAxLjMxLjA2LjA5LjA2LjE0LjE2LjEzLjI2LDAsLjI2LS4xNy4zOC0uNTIuMzhoLjAyWiIgc3R5bGU9ImZpbGw6IzM3NDc2MDsiLz48cGF0aCBkPSJtMTA5LjE4LDQ0Ljc1Yy0uMTYtLjEtLjM0LS4xNi0uNTMtLjE5LS40My0uMS0uNjQtLjIyLS42NC0uMzZzLjE3LS4yOS41LS4yOWMuMjUsMCwuNS4wNS43My4xNywwLS4xNSwwLS4zLDAtLjQ1LS4yMS0uMDctLjQzLS4xLS42NS0uMS0uMjMsMC0uNDYuMDQtLjY3LjE0LS4yLjExLS4zMi4zMy0uMzEuNTYsMCwuMi4wOS40LjI2LjUxLjEzLjA2LjI3LjExLjQxLjE0LjE2LjA0LjMyLjA5LjQ4LjE1LjE2LjA3LjIzLjE1LjIzLjI0cy0uMTguMzUtLjU1LjM1Yy0uMywwLS41OS0uMDktLjgzLS4yNy4wMS4xNy4wMS4zMywwLC41LjI2LjExLjU1LjE2LjgzLjE1LjIzLjAxLjQ3LS4wNC42Ny0uMTYuMi0uMTMuMzEtLjM2LjMtLjYuMDItLjE5LS4wNy0uMzgtLjIzLS40OVoiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBhdGggZD0ibTM1LjcsMzcuMTRjLjIyLDAsLjMzLS4xMi4zMy0uMzVzLS4xMS0uMzYtLjMzLS4zNi0uMzMuMTItLjMzLjM2LjExLjM1LjMzLjM1WiIgc3R5bGU9ImZpbGw6IzM3NDc2MDsiLz48cGF0aCBkPSJtMzkuNiw0MC4zN2MtLjIzLDAtLjM0LjEyLS4zNC4zNnMuMTEuMzUuMzQuMzUuMzMtLjExLjMzLS4zNS0uMTEtLjM2LS4zMy0uMzZaIiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxwYXRoIGQ9Im0zOC45NSw0MC43M2MwLS4yNC0uMTEtLjM2LS4zMy0uMzZzLS4zNC4xMi0uMzQuMzYuMTEuMzUuMzQuMzUuMzMtLjExLjMzLS4zNVoiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBhdGggZD0ibTQ0Ljk1LDM3LjAyaC0uNTR2Mi42MWgtLjRjLS4xOSwwLS4zNy0uMDctLjUtLjItLjEzLS4xNC0uMi0uMzItLjItLjUxdi0xLjQyaC0uNTR2Mi4xMWgtLjRjLS4xOSwwLS4zNy0uMDctLjUtLjItLjEzLS4xNC0uMi0uMzItLjItLjUxdi0xLjRoLS41NHYyLjExaC0xYy0uMTcsMC0uMzQtLjA1LS40Ni0uMTctLjEyLS4xMi0uMTktLjI4LS4xOC0uNDV2LTJoLS41N3YyLjYxaC0uODVjLS4xNywwLS4zMy0uMDYtLjQ2LS4xNy0uMTItLjEyLS4xOC0uMjgtLjE3LS40NXYtMmgtLjU1djMuMTJjLjA0LjUxLS4zMy45Ni0uODUsMS4wMS0uMDcsMC0uMTUsMC0uMjIsMGgtLjM0Yy0uMjQuMDEtLjQ3LS4xLS42Mi0uMjktLjE1LS4yNC0uMjMtLjUyLS4yMS0uOC0uMDEtLjQ3LjA2LS45NC4yMi0xLjM4aC0uNTRjLS4xOC40NS0uMjYuOTMtLjI2LDEuNDItLjAyLjQxLjEuODEuMzUsMS4xMy4yMy4yOC41OC40My45NC40MmguNDZjLjc3LjExLDEuNDktLjQyLDEuNi0xLjE5LjAyLS4xMi4wMi0uMjUsMC0uMzh2LS4zNGMuMTIuMjMuMzUuMzcuNjEuMzZoMS40NXYtLjM3Yy4xNC4yNi40My40LjcyLjM3aDEuNTF2LS4zN2MuMTQuMjYuNDMuNC43Mi4zN2guOTJ2LS4zN2MuMTQuMjYuNDMuNC43Mi4zN2guOTJsLS4wNC0zLjAzWiIgc3R5bGU9ImZpbGw6IzM3NDc2MDsiLz48cGF0aCBkPSJtNTAuMTEsMzYuNDNjLjIyLDAsLjMzLS4xMi4zMy0uMzZzLS4xMS0uMzYtLjMzLS4zNmMtLjIyLDAtLjMzLjEyLS4zMy4zNnMuMTEuMzYuMzMuMzZaIiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxwYXRoIGQ9Im02My40OCwzOS42M2gtMWMtLjE3LDAtLjM0LS4wNS0uNDYtLjE3LS4xMi0uMTItLjE5LS4yOC0uMTgtLjQ1di0zLjc1aC0uNTd2NC4zN2gtMS44N2MuMTctLjEyLjMtLjI5LjM4LS40OC4wOS0uMi4xNC0uNDMuMTQtLjY1LjAyLS40Mi0uMTItLjgzLS40LTEuMTQtLjI4LS4yOC0uNjctLjQyLTEuMDYtLjQxLS40Mi0uMDItLjgyLjE3LTEuMDkuNDktLjI5LjM0LS40NC43OC0uNDIsMS4yMy0uMDIuMzUuMDUuNjkuMjIsMWgtMS40NHYtMS41N2MuMDQtLjU4LS4xNy0xLjE1LS41Ni0xLjU4LS40NC0uNC0xLjAyLS42MS0xLjYyLS41Ny0uNDUsMC0uOS4wNi0xLjMzLjJsLjE1LjQ5Yy4zOC0uMTIuNzgtLjE4LDEuMTgtLjE4LjQ1LS4wNC45LjExLDEuMjQuNDIuMjkuMzYuNDQuODEuNCwxLjI3djEuNTJoLTF2LTIuMjloLS43MWMtLjQ2LS4wMy0uOTEuMS0xLjI5LjM2LS4zMS4yNC0uNDguNjEtLjQ2LDEtLjAzLjM3LjE0LjcyLjQ1LjkyaC0xLjEzYy0uMTcsMC0uMzQtLjA1LS40Ni0uMTctLjEyLS4xMi0uMTgtLjI4LS4xNy0uNDV2LTJoLS41N3YyLjYxaC0uODZjLS4xOCwwLS4zNS0uMDgtLjQ4LS4yLS4xNC0uMTEtLjI0LS4yNi0uMjgtLjQzLS4xNC0uOTQtLjcyLTEuNzUtMS41Ny0yLjE4bC0uMjEuNDljLjgxLjUsMS4zMiwxLjM3LDEuMzYsMi4zMmgtMi4xM3YuNWgyLjY4di0uMzZjLjEzLjIxLjM2LjM0LjYxLjM1aDEuNDV2LS4zN2MuMTQuMjYuNDMuNC43Mi4zN2gxMC43NHYtLjM3Yy4xNS4yNS40My40LjcyLjM3aDEuNDd2LTQuODdoLS41OXY0LjM2Wm0tOS43OCwwaC0uNTNjLS4yNCwwLS40OC0uMDgtLjY1LS4yNS0uMTctLjE3LS4yNS0uNDEtLjI0LS42NSwwLS41OS4zOS0uODksMS4xNi0uODloLjI2djEuNzlabTUuNC0uMzFjLS4xOS4yMS0uNDcuMzMtLjc1LjMxaC0uNThjLS4xOC0uMy0uMjYtLjY1LS4yMy0xLS4wMi0uMzIuMDgtLjYzLjI3LS44OS4zLS4zOC44NS0uNDQsMS4yMi0uMTQuMDMuMDIuMDYuMDUuMDkuMDguMTcuMjEuMjYuNDguMjUuNzYuMDMuMzItLjA3LjYzLS4yNy44OFoiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBhdGggZD0ibTY3LjY0LDM2LjQzYy4yMywwLC4zNC0uMTIuMzQtLjM2cy0uMTEtLjM2LS4zNC0uMzYtLjMzLjEyLS4zMy4zNi4xMS4zNi4zMy4zNloiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBhdGggZD0ibTY4LjYzLDM2LjQzYy4yMiwwLC4zMy0uMTIuMzMtLjM2cy0uMTEtLjM2LS4zMy0uMzZjLS4yMywwLS4zNC4xMi0uMzQuMzZzLjExLjM2LjM0LjM2WiIgc3R5bGU9ImZpbGw6IzM3NDc2MDsiLz48cGF0aCBkPSJtNzAuODUsNDAuNzNjMC0uMjQtLjExLS4zNi0uMzMtLjM2cy0uMzMuMTItLjMzLjM2LjExLjM1LjMzLjM1LjMzLS4xMS4zMy0uMzVaIiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxwYXRoIGQ9Im03MS40MSwzNy4wMmgtLjU3djIuNjFoLTEuNTF2LTIuNjFoLTFjLS40Ni0uMDItLjkyLjE0LTEuMjcuNDQtLjMzLjMxLS41Ljc2LS40OCwxLjIxLS4wNi43NC40OSwxLjQsMS4yMywxLjQ2LjA4LDAsLjE1LDAsLjIzLDBoMy4zNGwuMDMtMy4xMVptLTIuNjIsMi42MWgtLjc0Yy0uNTgsMC0uODctLjMzLS44Ny0xLS4wMi0uMzEuMDktLjYyLjMxLS44NC4yNS0uMjEuNTctLjMyLjg5LS4zaC40MXYyLjE0WiIgc3R5bGU9ImZpbGw6IzM3NDc2MDsiLz48cGF0aCBkPSJtNzEuMTcsNDAuNzNjMCwuMjQuMTEuMzUuMzMuMzVzLjMzLS4xMS4zMy0uMzUtLjExLS4zNi0uMzMtLjM2LS4zMy4xMy0uMzMuMzZaIiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxwYXRoIGQ9Im03My4xLDM2LjgybC0uMjEuNDljLjgxLjUsMS4zMiwxLjM3LDEuMzYsMi4zMmgtMi4xM3YuNWgyLjY4di0uNDljLS4yNi0xLjU0LS44My0yLjQ4LTEuNy0yLjgyWiIgc3R5bGU9ImZpbGw6IzM3NDc2MDsiLz48cGF0aCBkPSJtODguNTcsMzkuNjNoLS44NWMtLjE3LDAtLjMzLS4wNi0uNDYtLjE3LS4xMi0uMTItLjE5LS4yOC0uMTgtLjQ1di0yaC0uNTR2Mi42MWgtLjRjLS4xOSwwLS4zNy0uMDctLjUtLjItLjEzLS4xNC0uMi0uMzItLjItLjUxdi0xLjQxaC0uNTR2Mi4xMWgtLjQyYy0uMTksMC0uMzctLjA3LS41LS4yLS4xMy0uMTQtLjItLjMyLS4yLS41MXYtMS40aC0uNTR2Mi4xMWgtMS42M2MtLjI0LDAtLjQ4LS4wNS0uNzEtLjE0LjM3LS4yNS42Ni0uNi44NC0xLC4yLS40LjMxLS44My4zMS0xLjI4LS40LS4yOS0uOS0uNDQtMS40LS40MS0uMzUsMC0uNjkuMDgtMSwuMjItLjMxLjEzLS41Ny4zNS0uNzcuNjIuMDcuMzYuMi43LjQsMSwuMTguMzEuNDIuNTkuNzEuODEtLjI0LjA5LS41LjEzLS43Ni4xM2gtMS4ydi0yLjYxaC0uODRjLS40Ni0uMDItLjkyLjE0LTEuMjcuNDQtLjMzLjMxLS41Ljc2LS40OCwxLjIxLS4wMy40LjExLjc5LjM3LDEuMDguMjkuMjcuNjcuNCwxLjA2LjM4aC42MnYuMThjLjAxLjI0LS4wOC40Ny0uMjUuNjMtLjE5LjE2LS40My4yNC0uNjcuMjMtLjMyLS4wMS0uNjMtLjEtLjkxLS4yNmwtLjI2LjQzYy4zNC4yMi43NC4zNCwxLjE1LjMzLjQuMDIuNzktLjExLDEuMDktLjM3LjI3LS4yNi40MS0uNjMuMzktMXYtLjE1aDEuMjFjLjQyLDAsLjgzLS4xMSwxLjE5LS4zMi4zNi4yLjc3LjMxLDEuMTkuMzJoMi4xNHYtLjM3Yy4xNC4yNi40My40LjcyLjM3aDF2LS4zN2MuMTQuMjYuNDMuNC43Mi4zN2guOTJ2LS4zN2MuMTIuMjIuMzYuMzYuNjEuMzZoMS40NXYtNC44N2gtLjU3bC0uMDQsNC40M1ptLTExLDBoLS42Yy0uNTksMC0uODgtLjMzLS44OC0xLS4wMi0uMzEuMDktLjYyLjMxLS44NC4yNS0uMjEuNTctLjMyLjg5LS4zaC4yOHYyLjE0Wm0yLjk1LS40MmMtLjQ4LS4zNC0uODEtLjgzLS45NS0xLjQuMTQtLjE1LjMyLS4yNy41MS0uMzUuMi0uMS40My0uMTUuNjUtLjE1LjI4LS4wMi41NS4wNC43OS4xOC0uMDQuNzEtLjQzLDEuMzUtMS4wNCwxLjcyaC4wNFoiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHJlY3QgeD0iOTAuMjMiIHk9IjM1LjI2IiB3aWR0aD0iLjU3IiBoZWlnaHQ9IjQuODciIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBhdGggZD0ibTk1LjM4LDM2LjQzYy4yMiwwLC4zMy0uMTIuMzMtLjM2cy0uMTEtLjM2LS4zMy0uMzZjLS4yMywwLS4zNC4xMi0uMzQuMzZzLjExLjM2LjM0LjM2WiIgc3R5bGU9ImZpbGw6IzM3NDc2MDsiLz48cGF0aCBkPSJtOTQuNCwzNi40M2MuMjIsMCwuMzMtLjEyLjMzLS4zNnMtLjExLS4zNi0uMzMtLjM2Yy0uMjMsMC0uMzQuMTItLjM0LjM2cy4xMS4zNi4zNC4zNloiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBhdGggZD0ibTk4LjQ4LDM2LjQxdi0uMzJsLS41My4wN2gtLjExYy0uMTItLjA1LS4yLS4xNy0uMi0uMywwLS4yMi4xMS0uMzMuMzQtLjMzLjExLDAsLjIyLjAzLjMyLjA4bC4wOS0uMjljLS4xMy0uMDctLjI3LS4xLS40Mi0uMS0uMTcsMC0uMzQuMDQtLjQ4LjE1LS4xMS4xMS0uMTguMjctLjE3LjQzLDAsLjE2LjA4LjMyLjIyLjRoLS4zdi4yOWwuNjYtLjA5aC41OFoiIHN0eWxlPSJmaWxsOiMzNzQ3NjA7Ii8+PHBhdGggZD0ibTEwMC40OCw0MC4zN2MtLjIyLDAtLjMzLjEyLS4zMy4zNnMuMTEuMzUuMzMuMzUuMzMtLjExLjMzLS4zNS0uMDktLjM2LS4zMy0uMzZaIiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxwYXRoIGQ9Im05OS44Niw0MC43M2MwLS4yNC0uMTItLjM2LS4zNC0uMzZzLS4zMy4xMi0uMzMuMzYuMTEuMzUuMzMuMzVjLjE3LjAyLjMyLS4xMS4zNC0uMjgsMC0uMDIsMC0uMDUsMC0uMDdaIiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxwYXRoIGQ9Im0xMDYuNDgsNDAuMTNoMS4yOXYtNC44N2gtLjU3djQuMzdoLTEuNDl2LTEuNTdjLjA0LS41OC0uMTctMS4xNS0uNTYtMS41OC0uNDQtLjQtMS4wMi0uNjEtMS42Mi0uNTctLjQ1LDAtLjkuMDYtMS4zMy4ybC4xNS40OWMuMzgtLjEyLjc4LS4xOCwxLjE4LS4xOC40NS0uMDQuOS4xMSwxLjI0LjQyLjI5LjM2LjQ0LjgxLjQsMS4yN3YxLjUyaC0xdi0yLjI5aC0uNzdjLS40Ni0uMDMtLjkyLjEtMS4zLjM2LS4zMS4yNC0uNDguNjEtLjQ2LDEtLjAzLjM3LjE0LjcyLjQ1LjkyaC0xLjExYy0uMTguMDMtLjM2LS4wMS0uNS0uMTItLjEyLS4xMi0uMTgtLjI4LS4xNy0uNDV2LTJoLS41N3YyLjYxaC0xYy0uMTcsMC0uMzQtLjA1LS40Ni0uMTctLjEyLS4xMi0uMTktLjI4LS4xOC0uNDV2LTJoLS41N3YyLjYxaC0xLjQ1di0yLjYxaC0xYy0uNDYtLjAyLS45Mi4xNC0xLjI3LjQ0LS4zMy4zMS0uNS43Ni0uNDgsMS4yMS0uMDYuNzQuNDksMS40LDEuMjMsMS40Ni4wOCwwLC4xNSwwLC4yMywwaDMuMzR2LS4zN2MuMTUuMjUuNDMuNC43Mi4zN2gxLjQ3di0uMzdjLjE0LjI2LjQzLjQuNzIuMzdoNS40NHYtLjAyWm0tMTAuOTMtLjVoLS43M2MtLjU5LDAtLjg4LS4zMy0uODgtMS0uMDItLjMxLjA5LS42Mi4zMS0uODQuMjUtLjIxLjU3LS4zMi44OS0uM2guNDF2Mi4xNFptOC4xMSwwaC0uNTNjLS4yNCwwLS40Ny0uMDgtLjY0LS4yNS0uMTctLjE3LS4yNi0uNDEtLjI1LS42NSwwLS41OS4zOS0uODksMS4xNi0uODloLjI2djEuNzlaIiBzdHlsZT0iZmlsbDojMzc0NzYwOyIvPjxyZWN0IHg9IjEwOC44NSIgeT0iMzUuMjYiIHdpZHRoPSIuNTciIGhlaWdodD0iNC44NyIgc3R5bGU9ImZpbGw6IzM3NDc2MDsiLz48cGF0aCBkPSJtNTIuNjcsMjguOTRjLTIuMDYsMS4zOC00LjksMi4wNi04LjQ1LDIuMDYtMy41My4wOC03LjA1LS41Ny0xMC4zMi0xLjkxLS4wNC0yLjA4LS4yNC00LjE2LS42LTYuMjEsMy4wNCwyLjIxLDYuNzEsMy4zOCwxMC40NywzLjMzLDQuNjQsMCw3LTEuNDYsNy00LjM0LDAtMS4xNi0xLTIuMi0zLTMuMDYtMS45Ny0uNzUtMy45OS0xLjM4LTYuMDUtMS44Ny0xLjc2LS4zNy0zLjQ3LS45Ni01LjA5LTEuNzYtMi4xNy0xLjM4LTMuNDQtMy44Mi0zLjMzLTYuMzktLjE2LTIuOTIsMS40LTUuNjYsNC03QzM5Ljg4LjUxLDQyLjc1LS4xLDQ1LjYzLjAzYzIuOC4wMiw1LjU4LjQyLDguMjcsMS4yLDAsMS40OS4xMSwzLjQuMzMsNS42OC0yLjgyLTEuNDQtNS45NS0yLjE2LTkuMTItMi4wOS00LjIyLDAtNi4zMiwxLjE5LTYuMzIsMy41NSwwLDEuODMsMi42NywzLjM0LDgsNC41MiwyLjM3LjM5LDQuNjUsMS4yMSw2LjczLDIuNCwyLjAxLDEuNCwzLjEzLDMuNzYsMi45NSw2LjItLjA2LDMuMzQtMS4yOSw1Ljg0LTMuOCw3LjQ1WiIgc3R5bGU9ImZpbGw6dXJsKCNiKTsiLz48cGF0aCBkPSJtODYuMjcsMjkuNDNjLTMuMTQsMS4xMy02LjQ2LDEuNjYtOS43OSwxLjU3LTguMTIsMC0xMy4zNS0zLjE0LTE1Ljc4LTkuNDYtLjc2LTItMS4xNC00LjEyLTEuMTItNi4yNSwwLTQuODYsMS40OS04LjYzLDQuNDgtMTEuMzZTNzAuODcsMCw3NS43NywwYzMuMzcsMCw2LjcyLjUyLDkuOTQsMS41MywwLDEtLjA3LDEuNzItLjA3LDIuMjEsMCwxLjI0LjEzLDIuNDguMzcsMy43LTMtMS42NC02LjM0LTIuNTQtOS43Ni0yLjYyLTIuNzktLjEzLTUuNTIuODUtNy41OSwyLjczLTEuOTYsMS45NS0zLjAxLDQuNjQtMi44OCw3LjQxLS4xNywzLjAyLjk1LDUuOTYsMy4wNyw4LjExLDIuMjUsMi4wNCw1LjIyLDMuMTEsOC4yNiwyLjk1LDMuNTMtLjA5LDYuOTctMS4xLDEwLTIuOTEtLjQ2LDIuMDgtLjc0LDQuMTktLjg0LDYuMzJaIiBzdHlsZT0iZmlsbDp1cmwoI2MpOyIvPjxwYXRoIGQ9Im0xMDkuOTYsNS45MWMtLjIxLTEuOTYtLjMxLTMuOTQtLjMtNS45MWgtMTkuNDRsNi4xMyw0LjgyczkuOTctLjY5LDEzLjYxLDEuMDlaIiBzdHlsZT0iZmlsbDp1cmwoI2QpOyIvPjxwYXRoIGQ9Im0xMDMuNzUsMTcuOTF2LTQuODJjLTUuNDUsMC0xMy41MywyLjQxLTEzLjUzLDIuNDEsMCwwLDguMDEsMi40MSwxMy41MywyLjQxWiIgc3R5bGU9ImZpbGw6dXJsKCNlKTsiLz48cGF0aCBkPSJtMTA5Ljk2LDI1LjA5Yy0uMjEsMS45Ni0uMzEsMy45My0uMyw1LjloLTE5LjQ0bDYuMTMtNC44MnM5Ljk3LjcsMTMuNjEtMS4wOFoiIHN0eWxlPSJmaWxsOnVybCgjZik7Ii8+PHBvbHlnb24gcG9pbnRzPSIyNS40OCAxNi41MiAyNy44NiAxMi45NSAxMy45MyAyMi42NCAwIDEyLjk1IDIuMzggMTYuNTIgMTEuNTQgMjQuMzEgMS45MyAzMC45OSA4LjQ1IDMwLjk5IDEzLjkzIDI2LjM0IDE5LjQxIDMwLjk5IDI1LjkzIDMwLjk5IDE2LjMyIDI0LjMxIDI1LjQ4IDE2LjUyIiBzdHlsZT0iZmlsbDp1cmwoI2cpOyIvPjxwYXRoIGQ9Im0yMi40OCw4LjVjLjAyLS4yNy4wMi0uNTUsMC0uODItMi44LTEuOTMtNC43Ni0yLjQtNi44OC0yLjI3LDItLjYxLDQuMS0uNzksNi4xNy0uNTUtLjUtMS4xNi0xLjI1LTIuMi0yLjE4LTMuMDYtMS44NC4zOC0zLjUyLDEuMzMtNC44MSwyLjcuNjYtMS4yNywxLjE3LTIuNjEsMS41MS00LTEuNTItLjQ0LTMuMTItLjQ0LTQuNjQsMCwuMzQsMS4zOS44NSwyLjczLDEuNTEsNC0xLjI5LTEuMzYtMi45Ni0yLjMtNC44LTIuNjgtLjkzLjg2LTEuNjgsMS45LTIuMTgsMy4wNiwyLjA4LS4yNCw0LjE4LS4wNiw2LjE4LjU1LTIuMTMtLjEzLTQuMDkuMzQtNi44OSwyLjI3di44MmMwLDEuMDguMTksMi4xNi41NywzLjE3LDEuODMtMS44MiwzLjgyLTMuNDcsNS45NS00LjkzLTIuNDEsMS44OS0zLjk2LDQuNjctNC4zLDcuNzIuOTUsMS4wOSwyLjE1LDEuOTMsMy41MSwyLjQzLjIxLTMuNDMuOTYtNi44LDIuMjItMTAsLjA2LDMuOTItLjQ0LDEwLjQ0LS42NCwxMy41OWwxLjI1Ljg3LDEuMi0uODRjLS4xOS0zLjEzLS42OS05LjY5LS42NC0xMy42MiwxLjI2LDMuMiwyLjAxLDYuNTcsMi4yMywxMCwxLjM2LS41LDIuNTYtMS4zNCwzLjUxLTIuNDMtLjM0LTMuMDUtMS45LTUuODMtNC4zMS03LjcyLDIuMTMsMS40Niw0LjEyLDMuMTEsNS45NSw0LjkzLjM2LTEuMDIuNTMtMi4xLjUxLTMuMTlaIiBzdHlsZT0iZmlsbDp1cmwoI2gpOyIvPjxwYXRoIGQ9Im0yMi40OCw4LjQydi0uODJjLTIuODEtMS45NC00Ljc4LTIuNDEtNi45Mi0yLjI4LDIuMDEtLjYxLDQuMTItLjc5LDYuMi0uNTUtLjUtMS4xNy0xLjI1LTIuMjItMi4xOS0zLjA3LTEuODQuMzktMy41MiwxLjMyLTQuODEsMi42OS42Ny0xLjI4LDEuMTgtMi42NCwxLjUyLTQuMDUtMS41Mi0uNDQtMy4xNC0uNDQtNC42NiwwLC4zNCwxLjQxLjg1LDIuNzcsMS41MSw0LjA1LTEuMjktMS4zNy0yLjk3LTIuMzEtNC44MS0yLjY5LS45NC44NS0xLjY5LDEuOS0yLjE5LDMuMDcsMi4wOC0uMjQsNC4xOS0uMDYsNi4yLjU1LTIuMTMtLjEzLTQuMS4zNC02LjkxLDIuMjgtLjAyLjI3LS4wMi41NSwwLC44MiwwLDEuMDkuMTksMi4xNy41NywzLjE5LDEuODQtMS44MywzLjg1LTMuNDksNi00Ljk1LTIuNDIsMS45LTMuOTgsNC42OS00LjMyLDcuNzUuOTUsMS4xLDIuMTcsMS45NCwzLjUzLDIuNDQuMjEtMy40NS45Ni02Ljg0LDIuMjMtMTAuMDYsMCwzLjkzLS40NCwxMC40OC0uNjQsMTMuNjVsMS4yNS44NywxLjIxLS44NWMtLjItMy4xNC0uNy05LjcyLS42NS0xMy42NywxLjI3LDMuMjIsMi4wMiw2LjYxLDIuMjQsMTAuMDYsMS4zNi0uNSwyLjU3LTEuMzQsMy41Mi0yLjQ0LS4zNC0zLjA2LTEuOS01Ljg1LTQuMzItNy43NSwyLjE1LDEuNDcsNC4xNSwzLjEyLDYsNC45NS4zMy0xLjAzLjQ4LTIuMTEuNDQtMy4xOVoiIHN0eWxlPSJmaWxsOnVybCgjaSk7Ii8+PHBhdGggZD0ibTE1LjQ4LDUuMzJjLjg5LS4xOCwxLjg1LS40MywyLjktLjU4LS4xMS0uMjEtLjI0LS40Mi0uMzktLjYxLS40MS0uNTEtLjkzLS45Mi0xLjUzLTEuMi0uNjUuNDEtMS4yNS45LTEuNzgsMS40Ni4zMi0uNTguNTktMS4xOC44Mi0xLjgtMS4wOS0uMjUtMi4yMS0uMy0zLjMyLS4xNC4yNC42Ny41MywxLjMyLjg3LDEuOTQtLjYzLS42OC0xLjM3LTEuMjUtMi4xOC0xLjctMS42Mi4zOC0zLjE5Ljk3LTQuNjcsMS43NWwtLjE1LjMzYzIuMDgtLjI0LDQuMTktLjA2LDYuMi41NS0yLjEzLS4xMy00LjEuMzQtNi45MSwyLjI4LS4wMi4yNy0uMDIuNTUsMCwuODIsMCwxLjA5LjE5LDIuMTcuNTcsMy4xOSwxLjg0LTEuODMsMy44NS0zLjQ5LDYtNC45NS0yLjQyLDEuOS0zLjk4LDQuNjktNC4zMiw3Ljc1Ljk1LDEuMSwyLjE3LDEuOTQsMy41MywyLjQ0LjIxLTMuNDUuOTYtNi44NCwyLjIzLTEwLjA2LDAsMi45Mi0uMjIsNy4yNi0uNDQsMTAuNjEuNjgtLjYzLDEuMzItMS4zLDEuOTMtMi0uMTgtMi45NS0uMzUtNi4yOC0uMzItOC42NS44NiwyLjE3LDEuNDksNC40MiwxLjg2LDYuNzIuOTEtMS4yNSwxLjYyLTIuNjIsMi4xMi00LjA4LS42OC0xLjA3LTEuNTQtMi0yLjU0LTIuNzcuOTUuNjIsMS44NywxLjI5LDIuNzUsMiwuMjYtLjk4LjI5LTIuMDEuMDktMy0xLjA4LS4zMi0yLjItLjQyLTMuMzItLjNaIiBzdHlsZT0iZmlsbDp1cmwoI2opOyBpc29sYXRpb246aXNvbGF0ZTsgb3BhY2l0eTouNzsiLz48cGF0aCBkPSJtMi40OCwxNi41OGw1LjM2LDQuNTVjLjcyLS4zOSwxLjQxLS44MiwyLjA4LTEuMjlMLjEyLDEzLjAybDIuMzYsMy41NloiIHN0eWxlPSJmaWxsOnVybCgjayk7IGlzb2xhdGlvbjppc29sYXRlOyBvcGFjaXR5Oi42OyIvPjwvc3ZnPg==";
+
+// --- SVG Illustrations ---
+
+function PractitionerIllustration() {
+  return (
+    <svg viewBox="0 0 400 220" style={{ width: "100%", height: "auto", borderRadius: 16 }}>
+      <defs>
+        <linearGradient id="pg1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#eceef3" />
+          <stop offset="100%" stopColor="#d5dae5" />
+        </linearGradient>
+        <linearGradient id="pg2" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stopColor={G} />
+          <stop offset="100%" stopColor={GD} />
+        </linearGradient>
+      </defs>
+      <rect width="400" height="220" rx="16" fill="url(#pg1)" />
+      {/* Grid pattern */}
+      {Array.from({ length: 20 }).map((_, i) => (
+        <line key={`h${i}`} x1="0" y1={i * 12} x2="400" y2={i * 12} stroke="#415373" strokeWidth="0.3" opacity="0.1" />
+      ))}
+      {Array.from({ length: 34 }).map((_, i) => (
+        <line key={`v${i}`} x1={i * 12} y1="0" x2={i * 12} y2="220" stroke="#415373" strokeWidth="0.3" opacity="0.1" />
+      ))}
+      {/* Person with helmet */}
+      <circle cx="200" cy="68" r="28" fill="url(#pg2)" opacity="0.9" />
+      <rect x="172" y="48" width="56" height="8" rx="4" fill={GOLD} opacity="0.9" />
+      <circle cx="200" cy="68" r="18" fill="#fff" opacity="0.15" />
+      {/* Face */}
+      <circle cx="192" cy="65" r="3" fill="#fff" />
+      <circle cx="208" cy="65" r="3" fill="#fff" />
+      <path d="M192 76 Q200 82 208 76" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" />
+      {/* Body */}
+      <rect x="185" y="96" width="30" height="40" rx="6" fill="url(#pg2)" />
+      {/* Badge */}
+      <rect x="192" y="102" width="16" height="20" rx="3" fill="#fff" opacity="0.9" />
+      <rect x="195" y="106" width="10" height="2" rx="1" fill={G} opacity="0.5" />
+      <rect x="195" y="110" width="8" height="2" rx="1" fill={G} opacity="0.3" />
+      <rect x="195" y="114" width="10" height="2" rx="1" fill={GOLD} opacity="0.5" />
+      {/* Arms */}
+      <rect x="165" y="100" width="20" height="8" rx="4" fill="url(#pg2)" />
+      <rect x="215" y="100" width="20" height="8" rx="4" fill="url(#pg2)" />
+      {/* Certificate left */}
+      <g transform="translate(60, 60)">
+        <rect width="60" height="80" rx="6" fill="#fff" stroke={G} strokeWidth="1.5" opacity="0.85" />
+        <rect x="10" y="10" width="40" height="4" rx="2" fill={G} opacity="0.3" />
+        <rect x="14" y="20" width="32" height="3" rx="1.5" fill="#ccc" />
+        <rect x="14" y="27" width="28" height="3" rx="1.5" fill="#ccc" />
+        <circle cx="30" cy="50" r="12" fill="none" stroke={GOLD} strokeWidth="2" />
+        <text x="30" y="54" textAnchor="middle" fontSize="10" fill={GOLD} fontWeight="bold">✓</text>
+        <rect x="15" y="68" width="30" height="3" rx="1.5" fill={G} opacity="0.2" />
+      </g>
+      {/* Steps right */}
+      <g transform="translate(280, 55)">
+        {[0, 1, 2, 3].map((i) => (
+          <g key={i} transform={`translate(0, ${i * 28})`}>
+            <circle cx="12" cy="12" r="10" fill={i < 3 ? G : "#ccc"} opacity={i < 3 ? 0.8 : 0.4} />
+            <text x="12" y="16" textAnchor="middle" fontSize="10" fill="#fff" fontWeight="bold">{i + 1}</text>
+            <rect x="28" y="8" width={40 - i * 6} height="8" rx="4" fill={i < 3 ? G : "#ccc"} opacity={0.3 - i * 0.05} />
+            {i < 3 && <line x1="12" y1="22" x2="12" y2="28" stroke={G} strokeWidth="2" opacity="0.3" />}
+          </g>
+        ))}
+      </g>
+      {/* Decorative dots */}
+      {[
+        [40, 30], [360, 30], [40, 190], [360, 190],
+        [30, 110], [370, 110], [150, 180], [250, 180],
+      ].map(([x, y], i) => (
+        <circle key={i} cx={x} cy={y} r={3 + (i % 3)} fill={G} opacity={0.08 + (i % 3) * 0.04} />
+      ))}
+      {/* Bottom label */}
+      <rect x="120" y="175" width="160" height="30" rx="15" fill="url(#pg2)" opacity="0.9" />
+      <text x="200" y="195" textAnchor="middle" fontSize="13" fill="#fff" fontFamily="'Noto Sans Arabic', sans-serif" fontWeight="600">مزاولي المهن الهندسية</text>
+    </svg>
+  );
+}
+
+function FirmsIllustration() {
+  return (
+    <svg viewBox="0 0 400 220" style={{ width: "100%", height: "auto", borderRadius: 16 }}>
+      <defs>
+        <linearGradient id="fg1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#e3f2fd" />
+          <stop offset="100%" stopColor="#bbdefb" />
+        </linearGradient>
+        <linearGradient id="fg2" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stopColor="#1565c0" />
+          <stop offset="100%" stopColor="#0d47a1" />
+        </linearGradient>
+      </defs>
+      <rect width="400" height="220" rx="16" fill="url(#fg1)" />
+      {/* Blueprint grid */}
+      {Array.from({ length: 22 }).map((_, i) => (
+        <line key={`fh${i}`} x1="0" y1={i * 10} x2="400" y2={i * 10} stroke="#1565c0" strokeWidth="0.2" opacity="0.12" />
+      ))}
+      {Array.from({ length: 40 }).map((_, i) => (
+        <line key={`fv${i}`} x1={i * 10} y1="0" x2={i * 10} y2="220" stroke="#1565c0" strokeWidth="0.2" opacity="0.12" />
+      ))}
+      {/* Building center */}
+      <rect x="155" y="40" width="90" height="120" rx="6" fill="url(#fg2)" opacity="0.85" />
+      <rect x="160" y="35" width="80" height="12" rx="4" fill="#1565c0" />
+      {/* Windows */}
+      {[0, 1, 2, 3].map((row) =>
+        [0, 1, 2].map((col) => (
+          <rect key={`w${row}${col}`} x={168 + col * 22} y={55 + row * 25} width="16" height="18" rx="2" fill="#fff" opacity={0.7 + (row + col) * 0.03} />
+        ))
+      )}
+      {/* Door */}
+      <rect x="185" y="135" width="30" height="25" rx="4" fill={GOLD} opacity="0.8" />
+      {/* Building left */}
+      <rect x="55" y="70" width="60" height="90" rx="5" fill="#1565c0" opacity="0.5" />
+      {[0, 1, 2].map((row) =>
+        [0, 1].map((col) => (
+          <rect key={`wl${row}${col}`} x={63 + col * 22} y={82 + row * 25} width="14" height="16" rx="2" fill="#fff" opacity="0.5" />
+        ))
+      )}
+      {/* Building right */}
+      <rect x="285" y="60" width="65" height="100" rx="5" fill="#1565c0" opacity="0.5" />
+      {[0, 1, 2].map((row) =>
+        [0, 1].map((col) => (
+          <rect key={`wr${row}${col}`} x={293 + col * 24} y={72 + row * 27} width="16" height="18" rx="2" fill="#fff" opacity="0.5" />
+        ))
+      )}
+      {/* License badge */}
+      <g transform="translate(40, 20)">
+        <rect width="50" height="40" rx="6" fill="#fff" stroke="#1565c0" strokeWidth="1.5" opacity="0.85" />
+        <rect x="8" y="8" width="34" height="3" rx="1.5" fill="#1565c0" opacity="0.4" />
+        <rect x="8" y="15" width="28" height="3" rx="1.5" fill="#ccc" />
+        <circle cx="25" cy="30" r="6" fill="none" stroke={GOLD} strokeWidth="1.5" />
+        <text x="25" y="33" textAnchor="middle" fontSize="8" fill={GOLD}>✓</text>
+      </g>
+      {/* Gear */}
+      <g transform="translate(320, 20)">
+        <circle cx="20" cy="20" r="14" fill="none" stroke="#1565c0" strokeWidth="3" opacity="0.3" />
+        <circle cx="20" cy="20" r="6" fill="#1565c0" opacity="0.3" />
+        {[0, 45, 90, 135].map((angle, i) => (
+          <rect key={i} x="18" y="4" width="4" height="8" rx="2" fill="#1565c0" opacity="0.3"
+            transform={`rotate(${angle}, 20, 20)`} />
+        ))}
+      </g>
+      {/* Connection lines */}
+      <line x1="115" y1="110" x2="155" y2="110" stroke="#1565c0" strokeWidth="2" strokeDasharray="4,3" opacity="0.3" />
+      <line x1="245" y1="110" x2="285" y2="110" stroke="#1565c0" strokeWidth="2" strokeDasharray="4,3" opacity="0.3" />
+      {/* Bottom label */}
+      <rect x="105" y="175" width="190" height="30" rx="15" fill="url(#fg2)" opacity="0.9" />
+      <text x="200" y="195" textAnchor="middle" fontSize="13" fill="#fff" fontFamily="'Noto Sans Arabic', sans-serif" fontWeight="600">المكاتب والشركات الهندسية</text>
+    </svg>
+  );
+}
+
+function FacilitiesIllustration() {
+  return (
+    <svg viewBox="0 0 400 220" style={{ width: "100%", height: "auto", borderRadius: 16 }}>
+      <defs>
+        <linearGradient id="fag1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#fff3e0" />
+          <stop offset="100%" stopColor="#ffe0b2" />
+        </linearGradient>
+        <linearGradient id="fag2" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stopColor="#e65100" />
+          <stop offset="100%" stopColor="#bf360c" />
+        </linearGradient>
+      </defs>
+      <rect width="400" height="220" rx="16" fill="url(#fag1)" />
+      {/* Diagonal lines pattern */}
+      {Array.from({ length: 30 }).map((_, i) => (
+        <line key={`d${i}`} x1={i * 28 - 100} y1="0" x2={i * 28} y2="220" stroke="#e65100" strokeWidth="0.3" opacity="0.06" />
+      ))}
+      {/* Factory/Facility */}
+      <rect x="120" y="55" width="160" height="100" rx="8" fill="url(#fag2)" opacity="0.75" />
+      {/* Chimney */}
+      <rect x="240" y="25" width="20" height="35" rx="3" fill="#bf360c" opacity="0.7" />
+      <ellipse cx="250" cy="20" rx="15" ry="8" fill="#e65100" opacity="0.15" />
+      <ellipse cx="248" cy="12" rx="10" ry="6" fill="#e65100" opacity="0.1" />
+      {/* Factory windows */}
+      {[0, 1, 2, 3].map((col) => (
+        <rect key={`fw${col}`} x={135 + col * 35} y={70} width="24" height="30" rx="3" fill="#fff" opacity="0.7" />
+      ))}
+      {/* Large door */}
+      <rect x="170" y="115" width="60" height="40" rx="4" fill="#fff" opacity="0.5" />
+      <rect x="198" y="115" width="4" height="40" fill="#e65100" opacity="0.3" />
+      {/* People icons */}
+      {[80, 320, 55, 350].map((x, i) => (
+        <g key={i} transform={`translate(${x}, ${85 + (i % 2) * 30})`}>
+          <circle cx="12" cy="8" r="8" fill={i < 2 ? G : "#1565c0"} opacity="0.6" />
+          <rect x="4" y="18" width="16" height="22" rx="4" fill={i < 2 ? G : "#1565c0"} opacity="0.5" />
+          {/* Small badge */}
+          <rect x="7" y="22" width="10" height="12" rx="2" fill="#fff" opacity="0.8" />
+          <rect x="9" y="25" width="6" height="2" rx="1" fill={GOLD} opacity="0.6" />
+        </g>
+      ))}
+      {/* Arrows connecting people to facility */}
+      <path d="M95 115 L120 115" fill="none" stroke="#e65100" strokeWidth="1.5" strokeDasharray="4,3" opacity="0.3" markerEnd="url(#arrow)" />
+      <path d="M305 115 L280 115" fill="none" stroke="#e65100" strokeWidth="1.5" strokeDasharray="4,3" opacity="0.3" />
+      {/* Checklist */}
+      <g transform="translate(10, 20)">
+        <rect width="55" height="55" rx="6" fill="#fff" opacity="0.85" stroke="#e65100" strokeWidth="1" />
+        {[0, 1, 2, 3].map((i) => (
+          <g key={i} transform={`translate(8, ${10 + i * 11})`}>
+            <rect width="8" height="8" rx="2" fill={i < 3 ? G : "#ccc"} opacity={i < 3 ? 0.7 : 0.3} />
+            {i < 3 && <text x="4" y="7" textAnchor="middle" fontSize="7" fill="#fff">✓</text>}
+            <rect x="12" y="2" width={24 - i * 3} height="4" rx="2" fill="#ccc" opacity="0.5" />
+          </g>
+        ))}
+      </g>
+      {/* Shield */}
+      <g transform="translate(335, 15)">
+        <path d="M25 5 L45 12 L45 32 Q45 48 25 55 Q5 48 5 32 L5 12 Z" fill="#fff" stroke="#e65100" strokeWidth="1.5" opacity="0.85" />
+        <text x="25" y="38" textAnchor="middle" fontSize="20" fill="#e65100" opacity="0.7">🛡</text>
+      </g>
+      {/* Bottom label */}
+      <rect x="150" y="175" width="100" height="30" rx="15" fill="url(#fag2)" opacity="0.9" />
+      <text x="200" y="195" textAnchor="middle" fontSize="13" fill="#fff" fontFamily="'Noto Sans Arabic', sans-serif" fontWeight="600">المنشآت</text>
+    </svg>
+  );
+}
+
+// --- Per-Item SVG Illustrations ---
+
+function IlluAccreditation() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <defs><linearGradient id="ia1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stopColor="#eceef3" /><stop offset="100%" stopColor="#d5dae5" /></linearGradient></defs>
+    <rect width="360" height="130" rx="10" fill="url(#ia1)" />
+    <circle cx="90" cy="40" r="18" fill={G} opacity="0.8" /><circle cx="85" cy="37" r="2" fill="#fff" /><circle cx="95" cy="37" r="2" fill="#fff" />
+    <path d="M85 46 Q90 50 95 46" fill="none" stroke="#fff" strokeWidth="1.5" /><rect x="78" y="60" width="24" height="26" rx="5" fill={G} opacity="0.7" />
+    <line x1="120" y1="55" x2="155" y2="55" stroke={G} strokeWidth="2" /><polygon points="155,55 149,51 149,59" fill={G} />
+    <rect x="168" y="15" width="75" height="82" rx="8" fill="#fff" stroke={G} strokeWidth="2" />
+    <rect x="180" y="24" width="50" height="5" rx="2.5" fill={G} opacity="0.3" /><rect x="182" y="34" width="42" height="4" rx="2" fill="#ddd" /><rect x="182" y="42" width="36" height="4" rx="2" fill="#ddd" />
+    <circle cx="205" cy="65" r="13" fill="none" stroke={GOLD} strokeWidth="2" /><text x="205" y="70" textAnchor="middle" fontSize="13" fill={GOLD} fontWeight="bold">✓</text>
+    <rect x="188" y="82" width="34" height="4" rx="2" fill={G} opacity="0.2" />
+    <text x="288" y="40" fontSize="14" opacity="0.2">⭐</text><text x="302" y="65" fontSize="10" opacity="0.15">⭐</text>
+    <rect x="100" y="105" width="160" height="20" rx="10" fill={G} opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">الحصول على الاعتماد المهني</text>
+  </svg>);
+}
+
+function IlluTrueData() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#f3e5f5" />
+    <rect x="55" y="8" width="110" height="90" rx="7" fill="#fff" stroke="#7b1fa2" strokeWidth="1.5" />
+    <rect x="68" y="18" width="84" height="7" rx="3" fill="#7b1fa2" opacity="0.2" />
+    {[0,1,2].map(i=>(<g key={i} transform={`translate(68,${34+i*20})`}><rect width="55" height="5" rx="2.5" fill="#ddd" /><rect x="64" y="-2" width="16" height="9" rx="3" fill={i<2?"#4caf50":"#ddd"} opacity="0.7" />{i<2&&<text x="72" y="6" textAnchor="middle" fontSize="7" fill="#fff" fontWeight="bold">✓</text>}</g>))}
+    <g transform="translate(200,20)"><circle cx="32" cy="32" r="26" fill="none" stroke="#7b1fa2" strokeWidth="2.5" opacity="0.5" /><line x1="50" y1="50" x2="65" y2="65" stroke="#7b1fa2" strokeWidth="3.5" strokeLinecap="round" opacity="0.5" /><text x="32" y="37" textAnchor="middle" fontSize="18" fill="#7b1fa2" opacity="0.6">📋</text></g>
+    <rect x="90" y="105" width="180" height="20" rx="10" fill="#7b1fa2" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">تقديم بيانات صحيحة ودقيقة</text>
+  </svg>);
+}
+
+function IlluSpecialization() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#e0f2f1" />
+    <circle cx="180" cy="45" r="36" fill="none" stroke="#00695c" strokeWidth="2" opacity="0.2" />
+    <circle cx="180" cy="45" r="24" fill="none" stroke="#00695c" strokeWidth="2" opacity="0.35" />
+    <circle cx="180" cy="45" r="12" fill="none" stroke="#00695c" strokeWidth="2.5" opacity="0.5" />
+    <circle cx="180" cy="45" r="4" fill="#00695c" opacity="0.8" />
+    <line x1="110" y1="22" x2="176" y2="43" stroke="#e65100" strokeWidth="2" /><polygon points="176,43 171,37 179,40" fill="#e65100" />
+    {["مدني","كهربائي","ميكانيكي"].map((t,i)=>(<g key={i} transform={`translate(${68+i*85},82)`}><rect width="52" height="17" rx="5" fill={i===0?"#00695c":"#b0bec5"} opacity={i===0?0.8:0.3} /><text x="26" y="12" textAnchor="middle" fontSize="7.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif">{t}</text></g>))}
+    <rect x="80" y="105" width="200" height="20" rx="10" fill="#00695c" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">مزاولة ضمن التخصص والدرجة المعتمدة</text>
+  </svg>);
+}
+
+function IlluNameBadge() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#e8eaf6" />
+    <rect x="90" y="5" width="180" height="80" rx="10" fill="#fff" stroke="#283593" strokeWidth="2" /><rect x="160" y="-2" width="40" height="11" rx="5" fill="#283593" />
+    <rect x="105" y="16" width="40" height="42" rx="5" fill="#283593" opacity="0.1" /><circle cx="125" cy="30" r="10" fill="#283593" opacity="0.3" /><rect x="113" y="44" width="24" height="8" rx="3" fill="#283593" opacity="0.2" />
+    <rect x="156" y="20" width="62" height="5" rx="2.5" fill="#283593" opacity="0.4" /><rect x="156" y="30" width="48" height="4" rx="2" fill="#ddd" /><rect x="156" y="39" width="55" height="4" rx="2" fill="#ddd" />
+    <rect x="156" y="52" width="42" height="7" rx="3" fill={GOLD} opacity="0.5" /><text x="177" y="58" textAnchor="middle" fontSize="5" fill="#7a5c00" fontWeight="bold">محترف #12345</text>
+    <rect x="80" y="105" width="200" height="20" rx="10" fill="#283593" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">ذكر الاسم والدرجة ورقم الاعتماد</text>
+  </svg>);
+}
+
+function IlluNoFakeTitle() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#fce4ec" />
+    <rect x="105" y="6" width="150" height="72" rx="8" fill="#fff" stroke="#c62828" strokeWidth="2" strokeDasharray="5,4" />
+    <text x="180" y="36" textAnchor="middle" fontSize="12" fill="#c62828" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">مهندس مستشار</text>
+    <text x="180" y="54" textAnchor="middle" fontSize="9" fill="#999" fontFamily="'Noto Sans Arabic',sans-serif">بدون اعتماد</text>
+    <line x1="115" y1="14" x2="245" y2="70" stroke="#c62828" strokeWidth="3" opacity="0.5" /><line x1="245" y1="14" x2="115" y2="70" stroke="#c62828" strokeWidth="3" opacity="0.5" />
+    <g transform="translate(42,22)"><polygon points="20,0 40,34 0,34" fill="#ff8f00" opacity="0.6" /><text x="20" y="28" textAnchor="middle" fontSize="16" fill="#fff" fontWeight="bold">!</text></g>
+    <rect x="75" y="105" width="210" height="20" rx="10" fill="#c62828" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">عدم انتحال ألقاب مهنية بدون اعتماد</text>
+  </svg>);
+}
+
+function IlluRenewal() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#fff8e1" />
+    <rect x="55" y="8" width="88" height="72" rx="6" fill="#fff" stroke="#f57f17" strokeWidth="1.5" /><rect x="55" y="8" width="88" height="18" rx="6" fill="#f57f17" opacity="0.7" />
+    <text x="99" y="22" textAnchor="middle" fontSize="9" fill="#fff" fontWeight="bold">2025</text>
+    {[0,1,2].map(r=>[0,1,2,3].map(c=>(<rect key={`${r}${c}`} x={64+c*17} y={32+r*14} width="11" height="9" rx="2" fill={r===2&&c===3?"#c62828":"#f5f5f5"} opacity={r===2&&c===3?0.6:0.4} />)))}
+    <g transform="translate(170,15)"><path d="M22,0 A22,22 0 1,1 0,22" fill="none" stroke="#f57f17" strokeWidth="2.5" /><polygon points="0,22 5,17 3,25" fill="#f57f17" /><text x="22" y="34" textAnchor="middle" fontSize="18">🔄</text></g>
+    <g transform="translate(250,12)"><rect width="50" height="58" rx="6" fill="#fff" stroke="#4caf50" strokeWidth="1.5" /><circle cx="25" cy="28" r="10" fill="none" stroke="#4caf50" strokeWidth="2" /><text x="25" y="32" textAnchor="middle" fontSize="10" fill="#4caf50">✓</text></g>
+    <rect x="80" y="105" width="200" height="20" rx="10" fill="#f57f17" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">تجديد الاعتماد قبل انتهاء الصلاحية</text>
+  </svg>);
+}
+
+function IlluLicense() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#e3f2fd" />
+    <rect x="80" y="5" width="200" height="78" rx="8" fill="#fff" stroke="#1565c0" strokeWidth="2" /><rect x="80" y="5" width="200" height="22" rx="8" fill="#1565c0" opacity="0.8" />
+    <text x="180" y="20" textAnchor="middle" fontSize="9.5" fill="#fff" fontWeight="bold" fontFamily="'Noto Sans Arabic',sans-serif">ترخيص مزاولة المهن الهندسية</text>
+    <rect x="98" y="34" width="140" height="4.5" rx="2" fill="#ddd" /><rect x="98" y="43" width="110" height="4.5" rx="2" fill="#ddd" /><rect x="98" y="52" width="120" height="4.5" rx="2" fill="#ddd" />
+    <circle cx="180" cy="72" r="8" fill="none" stroke={GOLD} strokeWidth="1.5" /><text x="180" y="76" textAnchor="middle" fontSize="8" fill={GOLD}>★</text>
+    <rect x="80" y="105" width="200" height="20" rx="10" fill="#1565c0" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">الحصول على ترخيص قبل المزاولة</text>
+  </svg>);
+}
+
+function IlluNoUnlicensed() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#ffebee" />
+    <g transform="translate(60,8)"><circle cx="22" cy="18" r="14" fill="#b71c1c" opacity="0.35" /><rect x="11" y="35" width="22" height="22" rx="4" fill="#b71c1c" opacity="0.25" /><text x="22" y="64" textAnchor="middle" fontSize="6.5" fill="#b71c1c" opacity="0.6" fontFamily="'Noto Sans Arabic',sans-serif">بدون اعتماد</text></g>
+    <g transform="translate(125,14)"><circle cx="20" cy="20" r="20" fill="none" stroke="#c62828" strokeWidth="2.5" /><line x1="6" y1="34" x2="34" y2="6" stroke="#c62828" strokeWidth="2.5" /></g>
+    <g transform="translate(200,4)"><rect width="100" height="72" rx="5" fill="#1565c0" opacity="0.22" /><rect x="30" y="32" width="40" height="40" rx="3" fill="#fff" opacity="0.4" />{[0,1].map(r=>[0,1,2].map(c=>(<rect key={`${r}${c}`} x={8+c*28} y={6+r*16} width="20" height="12" rx="2" fill="#fff" opacity="0.3" />)))}</g>
+    <rect x="55" y="105" width="250" height="20" rx="10" fill="#c62828" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">عدم تشغيل ممارس بدون اعتماد مهني</text>
+  </svg>);
+}
+
+function IlluApprovedOnly() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#eceef3" />
+    <rect x="80" y="5" width="200" height="78" rx="7" fill="#fff" stroke="#2e7d32" strokeWidth="1.5" />
+    {["تصميم معماري","إشراف هندسي","دراسات إنشائية","صيانة كهربائية"].map((t,i)=>(<g key={i} transform={`translate(95,${14+i*17})`}><rect width="11" height="11" rx="2.5" fill={i<3?"#2e7d32":"#ccc"} opacity={i<3?0.7:0.3} />{i<3&&<text x="5.5" y="9" textAnchor="middle" fontSize="8" fill="#fff">✓</text>}<text x="16" y="9" fontSize="8.5" fill={i<3?"#333":"#999"} fontFamily="'Noto Sans Arabic',sans-serif">{t}</text>{i===3&&<line x1="14" y1="5" x2="110" y2="5" stroke="#ccc" strokeWidth="1" />}</g>))}
+    <rect x="70" y="105" width="220" height="20" rx="10" fill="#2e7d32" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">الالتزام بالمهن المعتمدة في الترخيص</text>
+  </svg>);
+}
+
+function IlluBranch() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#e0f7fa" />
+    <rect x="130" y="6" width="100" height="52" rx="5" fill="#00838f" opacity="0.75" /><text x="180" y="36" textAnchor="middle" fontSize="7.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">المقر الرئيسي</text>
+    <rect x="30" y="28" width="60" height="34" rx="4" fill="#00838f" opacity="0.35" /><text x="60" y="48" textAnchor="middle" fontSize="7" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif">فرع</text>
+    <rect x="270" y="28" width="60" height="34" rx="4" fill="#00838f" opacity="0.35" /><text x="300" y="48" textAnchor="middle" fontSize="7" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif">فرع</text>
+    <line x1="90" y1="42" x2="130" y2="34" stroke="#00838f" strokeWidth="1.5" strokeDasharray="4,3" opacity="0.4" />
+    <line x1="230" y1="34" x2="270" y2="42" stroke="#00838f" strokeWidth="1.5" strokeDasharray="4,3" opacity="0.4" />
+    <rect x="142" y="62" width="76" height="16" rx="4" fill="#fff" stroke="#00838f" strokeWidth="1.5" /><text x="180" y="73" textAnchor="middle" fontSize="7" fill="#00838f" fontWeight="bold" fontFamily="'Noto Sans Arabic',sans-serif">✓ موافقة الهيئة</text>
+    <rect x="60" y="105" width="240" height="20" rx="10" fill="#00838f" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">موافقة الهيئة + مدير فرع مهندس سعودي</text>
+  </svg>);
+}
+
+function IlluRenewLicense() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#fff3e0" />
+    <g transform="translate(55,5)"><rect x="8" y="0" width="52" height="6" rx="3" fill="#e65100" opacity="0.4" /><rect x="8" y="64" width="52" height="6" rx="3" fill="#e65100" opacity="0.4" /><path d="M12,6 L12,26 Q34,40 34,40 Q34,40 56,26 L56,6" fill="#e65100" opacity="0.1" stroke="#e65100" strokeWidth="1.2" /><path d="M12,64 L12,44 Q34,32 34,32 Q34,32 56,44 L56,64" fill="#e65100" opacity="0.07" stroke="#e65100" strokeWidth="1.2" /><ellipse cx="34" cy="22" rx="10" ry="4" fill="#ffcc80" opacity="0.6" /><ellipse cx="34" cy="55" rx="13" ry="4" fill="#ffcc80" opacity="0.6" /></g>
+    <g transform="translate(170,6)"><rect width="108" height="60" rx="7" fill="#fff" stroke="#e65100" strokeWidth="1.5" /><rect x="10" y="8" width="88" height="5" rx="2.5" fill="#e65100" opacity="0.2" /><rect x="10" y="18" width="68" height="4" rx="2" fill="#ddd" /><rect x="18" y="32" width="72" height="18" rx="5" fill="#4caf50" opacity="0.7" /><text x="54" y="44" textAnchor="middle" fontSize="8" fill="#fff" fontWeight="bold" fontFamily="'Noto Sans Arabic',sans-serif">تجديد ✓</text></g>
+    <rect x="75" y="105" width="210" height="20" rx="10" fill="#e65100" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">تجديد الترخيص قبل الانتهاء</text>
+  </svg>);
+}
+
+function IlluSignStamp() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#f1f8e9" />
+    <rect x="70" y="4" width="220" height="78" rx="7" fill="#fff" stroke="#558b2f" strokeWidth="1.5" />
+    {[0,1,2,3].map(i=>(<rect key={i} x="90" y={14+i*11} width={140-i*20} height="4.5" rx="2" fill="#ddd" />))}
+    <path d="M100,66 Q120,55 140,66 Q160,77 180,64 Q195,58 210,66" fill="none" stroke="#1a237e" strokeWidth="1.5" opacity="0.5" />
+    <g transform="translate(228,48)"><circle cx="16" cy="16" r="14" fill="none" stroke="#c62828" strokeWidth="1.8" opacity="0.5" /><text x="16" y="14" textAnchor="middle" fontSize="5" fill="#c62828" fontFamily="'Noto Sans Arabic',sans-serif">معتمد</text><text x="16" y="22" textAnchor="middle" fontSize="7" fill="#c62828" fontWeight="bold">✓</text></g>
+    <rect x="70" y="105" width="220" height="20" rx="10" fill="#558b2f" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">التوقيع والمصادقة على الأعمال</text>
+  </svg>);
+}
+
+function IlluUpdateData() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#ede7f6" />
+    <rect x="80" y="4" width="148" height="74" rx="8" fill="#fff" stroke="#4527a0" strokeWidth="1.5" /><rect x="80" y="4" width="148" height="16" rx="8" fill="#4527a0" opacity="0.6" />
+    <circle cx="92" cy="12" r="3" fill="#ef5350" opacity="0.7" /><circle cx="101" cy="12" r="3" fill="#ffc107" opacity="0.7" /><circle cx="110" cy="12" r="3" fill="#4caf50" opacity="0.7" />
+    {[0,1,2].map(i=>(<g key={i} transform={`translate(93,${26+i*15})`}><rect width="88" height="9" rx="3" fill="#4527a0" opacity="0.06" /><rect x="92" y="1" width="16" height="7" rx="2.5" fill={i===1?"#ff8f00":"#4527a0"} opacity={i===1?0.7:0.12} />{i===1&&<text x="100" y="6" textAnchor="middle" fontSize="4" fill="#fff">تحديث</text>}</g>))}
+    <g transform="translate(255,18)"><circle cx="16" cy="16" r="20" fill="#4527a0" opacity="0.1" /><text x="16" y="14" textAnchor="middle" fontSize="14" fill="#4527a0" fontWeight="bold">30</text><text x="16" y="24" textAnchor="middle" fontSize="6" fill="#4527a0" fontFamily="'Noto Sans Arabic',sans-serif">يوم</text></g>
+    <rect x="65" y="105" width="230" height="20" rx="10" fill="#4527a0" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">تحديث البيانات وإخطار الهيئة خلال شهر</text>
+  </svg>);
+}
+
+function IlluConflict() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#fce4ec" />
+    <line x1="180" y1="8" x2="180" y2="28" stroke="#880e4f" strokeWidth="2.5" /><polygon points="180,5 183,12 177,12" fill="#880e4f" />
+    <line x1="105" y1="36" x2="255" y2="36" stroke="#880e4f" strokeWidth="2.5" />
+    <line x1="105" y1="36" x2="90" y2="56" stroke="#880e4f" strokeWidth="1.2" /><line x1="105" y1="36" x2="120" y2="56" stroke="#880e4f" strokeWidth="1.2" />
+    <ellipse cx="105" cy="60" rx="18" ry="4" fill="#880e4f" opacity="0.15" /><text x="105" y="53" textAnchor="middle" fontSize="6" fill="#880e4f" fontFamily="'Noto Sans Arabic',sans-serif">مشروع أ</text>
+    <line x1="255" y1="36" x2="240" y2="56" stroke="#880e4f" strokeWidth="1.2" /><line x1="255" y1="36" x2="270" y2="56" stroke="#880e4f" strokeWidth="1.2" />
+    <ellipse cx="255" cy="60" rx="18" ry="4" fill="#880e4f" opacity="0.15" /><text x="255" y="53" textAnchor="middle" fontSize="6" fill="#880e4f" fontFamily="'Noto Sans Arabic',sans-serif">مشروع ب</text>
+    <rect x="142" y="68" width="76" height="16" rx="5" fill="#fff" stroke="#880e4f" strokeWidth="1.5" /><text x="180" y="79" textAnchor="middle" fontSize="7" fill="#880e4f" fontWeight="bold" fontFamily="'Noto Sans Arabic',sans-serif">⚠️ إفصاح</text>
+    <rect x="60" y="105" width="240" height="20" rx="10" fill="#880e4f" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">الإفصاح عن تعارض المصالح</text>
+  </svg>);
+}
+
+function IlluVerifyAll() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#fff3e0" />
+    {[0,1,2,3].map(i=>(<g key={i} transform={`translate(${48+i*70},6)`}><circle cx="16" cy="14" r="12" fill={i<3?"#e65100":"#ccc"} opacity={i<3?0.5:0.25} /><rect x="6" y="28" width="20" height="20" rx="4" fill={i<3?"#e65100":"#ccc"} opacity={i<3?0.4:0.2} /><rect x="6" y="52" width="20" height="11" rx="3" fill="#fff" stroke={i<3?"#4caf50":"#f44336"} strokeWidth="1.5" /><text x="16" y="60" textAnchor="middle" fontSize="7" fill={i<3?"#4caf50":"#f44336"} fontWeight="bold">{i<3?"✓":"✗"}</text></g>))}
+    <g transform="translate(268,38)"><circle cx="16" cy="16" r="14" fill="none" stroke="#e65100" strokeWidth="2" opacity="0.4" /><line x1="26" y1="26" x2="36" y2="36" stroke="#e65100" strokeWidth="2" strokeLinecap="round" opacity="0.4" /></g>
+    <rect x="50" y="105" width="260" height="20" rx="10" fill="#e65100" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">التأكد من اعتماد جميع المهندسين العاملين</text>
+  </svg>);
+}
+
+function IlluNoHireUnlicensed() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#fbe9e7" />
+    <g transform="translate(55,6)"><circle cx="20" cy="16" r="13" fill="#b71c1c" opacity="0.3" /><rect x="9" y="32" width="22" height="20" rx="4" fill="#b71c1c" opacity="0.2" /><text x="20" y="60" textAnchor="middle" fontSize="6" fill="#b71c1c" opacity="0.6" fontFamily="'Noto Sans Arabic',sans-serif">بدون اعتماد</text></g>
+    <g transform="translate(115,12)"><circle cx="18" cy="18" r="18" fill="none" stroke="#c62828" strokeWidth="2.5" /><line x1="5" y1="31" x2="31" y2="5" stroke="#c62828" strokeWidth="2.5" /></g>
+    <g transform="translate(195,2)"><rect width="110" height="70" rx="5" fill="#bf360c" opacity="0.2" /><rect x="34" y="30" width="42" height="40" rx="3" fill="#fff" opacity="0.4" />{[0,1].map(r=>[0,1,2].map(c=>(<rect key={`${r}${c}`} x={8+c*32} y={6+r*16} width="24" height="12" rx="2" fill="#fff" opacity="0.3" />)))}</g>
+    <rect x="50" y="105" width="260" height="20" rx="10" fill="#bf360c" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">عدم تشغيل أي ممارس بدون اعتماد</text>
+  </svg>);
+}
+
+function IlluRightSpec() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#e0f2f1" />
+    <g transform="translate(62,8)"><rect width="78" height="58" rx="7" fill="#00695c" opacity="0.25" /><text x="39" y="28" textAnchor="middle" fontSize="8" fill="#00695c" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">المهام</text><text x="39" y="42" textAnchor="middle" fontSize="7" fill="#00695c" opacity="0.7" fontFamily="'Noto Sans Arabic',sans-serif">كهرباء</text></g>
+    <text x="162" y="42" textAnchor="middle" fontSize="24" fill="#00695c" opacity="0.4">=</text>
+    <g transform="translate(188,8)"><rect width="78" height="58" rx="7" fill="#00695c" opacity="0.55" /><text x="39" y="28" textAnchor="middle" fontSize="8" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">التخصص</text><text x="39" y="42" textAnchor="middle" fontSize="7" fill="#fff" opacity="0.8" fontFamily="'Noto Sans Arabic',sans-serif">كهرباء ✓</text></g>
+    <rect x="60" y="105" width="240" height="20" rx="10" fill="#00695c" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">عدم تكليف مهندس بمهام خارج تخصصه</text>
+  </svg>);
+}
+
+function IlluPeriodicCheck() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#eceef3" />
+    <rect x="65" y="4" width="115" height="76" rx="6" fill="#fff" stroke="#2e7d32" strokeWidth="1.5" />
+    {[0,1,2,3].map(i=>(<g key={i} transform={`translate(76,${12+i*16})`}><rect width="9" height="9" rx="2" fill={i<3?"#2e7d32":"#ffb300"} opacity={i<3?0.7:0.6} /><text x="4.5" y="7.5" textAnchor="middle" fontSize="7" fill="#fff" fontWeight="bold">{i<3?"✓":"!"}</text><rect x="14" y="2" width={48-i*8} height="5" rx="2.5" fill="#ddd" /></g>))}
+    <g transform="translate(210,4)"><circle cx="32" cy="32" r="30" fill="#fff" stroke="#2e7d32" strokeWidth="2" /><circle cx="32" cy="32" r="2.5" fill="#2e7d32" /><line x1="32" y1="32" x2="32" y2="14" stroke="#2e7d32" strokeWidth="2" strokeLinecap="round" /><line x1="32" y1="32" x2="46" y2="32" stroke="#2e7d32" strokeWidth="1.5" strokeLinecap="round" /></g>
+    <rect x="55" y="105" width="250" height="20" rx="10" fill="#2e7d32" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">التحقق الدوري من صلاحية الاعتمادات</text>
+  </svg>);
+}
+
+function IlluShowCredentials() {
+  return (<svg viewBox="0 0 360 130" style={{ width: "100%", borderRadius: 10 }}>
+    <rect width="360" height="130" rx="10" fill="#e3f2fd" />
+    <rect x="50" y="3" width="260" height="76" rx="7" fill="#fff" stroke="#1565c0" strokeWidth="1.5" />
+    {[0,1,2,3].map(i=>(<rect key={i} x="70" y={13+i*10} width={150-i*20} height="4" rx="2" fill="#ddd" />))}
+    <rect x="70" y="55" width="130" height="20" rx="5" fill="#e3f2fd" stroke="#1565c0" strokeWidth="1" strokeDasharray="3,3" />
+    <text x="135" y="63" textAnchor="middle" fontSize="5.5" fill="#1565c0" fontFamily="'Noto Sans Arabic',sans-serif">م. أحمد — محترف — #54321</text>
+    <text x="135" y="72" textAnchor="middle" fontSize="5.5" fill="#1565c0" opacity="0.5" fontFamily="'Noto Sans Arabic',sans-serif">هندسة مدنية</text>
+    <g transform="translate(222,50)"><circle cx="12" cy="12" r="11" fill="none" stroke={GOLD} strokeWidth="1.5" opacity="0.5" /><text x="12" y="16" textAnchor="middle" fontSize="10" fill={GOLD} opacity="0.6">★</text></g>
+    <rect x="60" y="105" width="240" height="20" rx="10" fill="#1565c0" opacity="0.85" />
+    <text x="180" y="119" textAnchor="middle" fontSize="9.5" fill="#fff" fontFamily="'Noto Sans Arabic',sans-serif" fontWeight="600">ذكر بيانات الاعتماد على جميع الأعمال</text>
+  </svg>);
+}
+
+const itemIllustrations = {
+  practitioner: [IlluAccreditation, IlluTrueData, IlluSpecialization, IlluNameBadge, IlluNoFakeTitle, IlluRenewal],
+  firms: [IlluLicense, IlluNoUnlicensed, IlluApprovedOnly, IlluBranch, IlluRenewLicense, IlluSignStamp, IlluUpdateData, IlluConflict],
+  facilities: [IlluVerifyAll, IlluNoHireUnlicensed, IlluRightSpec, IlluPeriodicCheck, IlluShowCredentials],
+};
+
+// --- Data ---
+const steps = {
+  practitioner: {
+    title: "مزاولي المهن الهندسية", icon: "👷", color: G,
+    Illustration: PractitionerIllustration,
+    items: [
+      { req: "الحصول على الاعتماد المهني من الهيئة قبل ممارسة أي عمل هندسي", violation: "مزاولة أي من المهن الهندسية دون اعتماد مهني أو خلال إيقافه أو بعد شطبه", penalty: "غرامة لا تزيد عن مليون ريال", icon: "🎫" },
+      { req: "تقديم بيانات صحيحة عند طلب الاعتماد المهني", violation: "تقديم بيانات غير مطابقة للحقيقة أو سلوك طرق غير نظامية", penalty: "سجن لا يتجاوز سنة و/أو غرامة لا تزيد عن مليون ريال", icon: "📋" },
+      { req: "مزاولة الأعمال ضمن التخصص والدرجة المعتمدة فقط", violation: "مزاولة تخصص أو درجة مهنية غير معتمدين", penalty: "غرامة حتى 100,000 ريال / إيقاف أو شطب الاعتماد", icon: "🎯" },
+      { req: "ذكر الاسم والدرجة المهنية ورقم الاعتماد على جميع الأعمال", violation: "عدم ذكر البيانات المهنية على الأعمال الهندسية", penalty: "غرامة حتى 100,000 ريال / إيقاف أو شطب الاعتماد", icon: "✍️" },
+      { req: "عدم استخدام أي لقب مهني إلا بعد الحصول على الاعتماد", violation: "انتحال لقب من ألقاب الدرجات المهنية", penalty: "سجن لا يتجاوز سنة و/أو غرامة لا تزيد عن مليون ريال", icon: "🚫" },
+      { req: "تجديد الاعتماد والتصنيف المهني قبل انتهاء الصلاحية", violation: "مزاولة العمل بعد انتهاء الاعتماد أو التصنيف", penalty: "غرامة حتى 100,000 ريال / إيقاف أو شطب الاعتماد", icon: "🔄" },
+    ]
+  },
+  firms: {
+    title: "المكاتب والشركات الهندسية", icon: "🏢", color: "#1565c0",
+    Illustration: FirmsIllustration,
+    items: [
+      { req: "الحصول على ترخيص من الهيئة قبل مزاولة أي مهنة هندسية", violation: "مزاولة المهن الهندسية دون ترخيص أو بعد إلغائه", penalty: "غرامة لا تزيد عن مليون ريال", icon: "📜" },
+      { req: "الامتناع عن تشغيل أي ممارس بدون اعتماد مهني", violation: "تشغيل ممارس هندسي دون اعتماد مهني مع العلم بذلك", penalty: "غرامة لا تزيد عن مليون ريال", icon: "🔒" },
+      { req: "الالتزام بالمهن المعتمدة فقط في الترخيص", violation: "عدم التقيد بالمهن المعتمدة في الترخيص", penalty: "غرامة حتى 100,000 ريال / إلغاء الترخيص", icon: "📌" },
+      { req: "أخذ موافقة الهيئة قبل فتح فرع + مدير فرع مهندس سعودي", violation: "فتح فرع بدون موافقة أو بدون مدير مهندس سعودي", penalty: "غرامة حتى 100,000 ريال / إلغاء الترخيص", icon: "🏗️" },
+      { req: "تجديد الترخيص قبل انتهاء الصلاحية", violation: "مزاولة العمل بعد انتهاء الترخيص", penalty: "غرامة حتى 100,000 ريال / إلغاء الترخيص", icon: "⏰" },
+      { req: "التوقيع والمصادقة على جميع الأعمال الهندسية", violation: "عدم التوقيع والمصادقة على الأعمال والمخططات", penalty: "غرامة حتى 100,000 ريال / إلغاء الترخيص", icon: "✅" },
+      { req: "تحديث البيانات وإخطار الهيئة بأي تغيير خلال شهر", violation: "عدم تحديث البيانات أو التأخر في الإخطار", penalty: "غرامة حتى 100,000 ريال / إلغاء الترخيص", icon: "📝" },
+      { req: "الإفصاح عن تعارض المصالح عند التعاقد", violation: "عدم الإفصاح عن التعارض المهني والأخلاقي", penalty: "غرامة حتى 100,000 ريال / إلغاء الترخيص", icon: "⚖️" },
+    ]
+  },
+  facilities: {
+    title: "المنشآت", icon: "🏭", color: "#e65100",
+    Illustration: FacilitiesIllustration,
+    items: [
+      { req: "التأكد من حصول جميع المهندسين على الاعتماد المهني", violation: "مزاولة المهن الهندسية دون اعتماد مهني ساري", penalty: "غرامة لا تزيد عن مليون ريال", icon: "✅" },
+      { req: "عدم تشغيل أي ممارس هندسي بدون اعتماد", violation: "تشغيل ممارس هندسي دون اعتماد مع العلم بذلك", penalty: "غرامة لا تزيد عن مليون ريال", icon: "🚫" },
+      { req: "عدم تكليف مهندس بمهام خارج تخصصه المعتمد", violation: "مزاولة تخصص أو درجة مهنية غير معتمدين", penalty: "غرامة حتى 100,000 ريال / إيقاف أو شطب الاعتماد", icon: "🎯" },
+      { req: "التحقق الدوري من صلاحية الاعتمادات والتصنيفات", violation: "مزاولة العمل بعد انتهاء الاعتماد أو التصنيف", penalty: "غرامة حتى 100,000 ريال / إيقاف أو شطب الاعتماد", icon: "🔄" },
+      { req: "ذكر بيانات الاعتماد على جميع الأعمال الهندسية", violation: "عدم ذكر الاسم والدرجة ورقم الاعتماد على الأعمال", penalty: "غرامة حتى 100,000 ريال / إيقاف أو شطب الاعتماد", icon: "📋" },
+    ]
+  }
+};
+
+const classifications = [
+  { grade: "مشارك", desc: "تقديم خدمات هندسية تحت إشراف معتمد محترف، والمساهمة في إعداد ومراجعة التقارير والتصاميم", color: "#4CAF50", icon: "🌱" },
+  { grade: "محترف", desc: "تقديم الخدمات والاستشارات الهندسية، اعتماد وختم الوثائق، إدارة العقود، والمهام القيادية", color: "#2196F3", icon: "⭐" },
+  { grade: "مستشار", desc: "جميع مهام المحترف بالإضافة إلى التدريب والإشراف والمشاركة في إعداد خطط تطوير القوى الهندسية", color: "#9C27B0", icon: "👑" },
+];
+
+const faqs = [
+  { q: "هل العبرة بالمسمى الوظيفي أم بالمهام الفعلية؟", a: "العبرة بالمهام الفعلية التي يباشرها الموظف، على أن تكون متسقة مع المسمى الوظيفي المعتمد والوصف الوظيفي والعقد." },
+  { q: "هل يشترط الاعتماد للعاملين في وظائف إدارية؟", a: "لا يشترط للوظائف الإدارية البحتة التي لا تتضمن مهام هندسية فعلية." },
+  { q: "هل يشمل النظام العاملين في إدارات المشاريع؟", a: "نعم إذا كانت المهام تتضمن قرارات هندسية أو اعتماد تصاميم أو إشراف فني. أما المهام التنظيمية البحتة فلا." },
+  { q: "هل يشمل النظام المتعاقدين المؤقتين؟", a: "نعم، يشمل جميع من يزاول عملاً هندسياً بأي صفة (دوام كامل، جزئي، تعاقدي، استشاري)." },
+  { q: "هل يشترط الاعتماد لغير السعوديين؟", a: "نعم، يشترط حصول غير السعوديين على اعتماد مهني ساري من الهيئة أسوة بالمواطنين." },
+  { q: "ما مسؤولية جهة العمل إذا شغلت موظفاً بدون اعتماد؟", a: "تقع المسؤولية على كل من الموظف وجهة العمل معاً، وتشمل العقوبات والغرامات المقررة." },
+  { q: "هل يشترط تجديد الاعتماد دورياً؟", a: "نعم، ويُعد عدم التجديد مزاولة دون اعتماد ساري." },
+  { q: "هل يشمل النظام الأعمال خارج المملكة؟", a: "لا، يطبق فقط على الأعمال داخل المملكة العربية السعودية." },
+];
+
+const inspectionPowers = [
+  { title: "الزيارات التفتيشية", desc: "جولات اعتيادية دورية، مباشرة بلاغات، أو رصد إلكتروني", icon: "🔍" },
+  { title: "جمع المعلومات والأدلة", desc: "الاطلاع على المستندات والعقود وتحرير المضبوطات", icon: "📂" },
+  { title: "ضبط المخالفات وتوثيقها", desc: "تحرير محاضر الضبط والتوثيق بالوسائل النظامية", icon: "📝" },
+  { title: "الاستعانة بالجهات الأمنية", desc: "عند وجود ما يستدعي التدخل الأمني", icon: "🛡️" },
+  { title: "الاستدعاء وسماع الأقوال", desc: "استدعاء المشتبه بهم وسماع أقوالهم", icon: "🎤" },
+  { title: "المتابعة التصحيحية", desc: "زيارات متابعة للتأكد من تصحيح المخالفات", icon: "🔄" },
+];
+
+function Card({ children, style, onClick }) {
+  return (
+    <div onClick={onClick} style={{
+      background: "#fff", borderRadius: 16, padding: 24,
+      boxShadow: "0 2px 16px rgba(0,0,0,0.06)",
+      transition: "all 0.3s ease",
+      cursor: onClick ? "pointer" : "default", ...style,
+    }}>{children}</div>
+  );
+}
+
+function ComplianceGuide() {
+  const [activeTab, setActiveTab] = useState("home");
+  const [selectedCategory, setSelectedCategory] = useState(null);
+  const [expandedFaq, setExpandedFaq] = useState(null);
+  const [expandedItem, setExpandedItem] = useState(null);
+
+  const tabs = [
+    { id: "home", label: "الرئيسية", icon: "🏠" },
+    { id: "journey", label: "رحلة الامتثال", icon: "🗺️" },
+    { id: "grades", label: "الدرجات المهنية", icon: "📊" },
+    { id: "inspection", label: "الرقابة والتفتيش", icon: "🔍" },
+    { id: "faq", label: "الأسئلة الشائعة", icon: "❓" },
+  ];
+
+  return (
+    <div dir="rtl" style={{
+      fontFamily: "'Noto Sans Arabic', 'Segoe UI', sans-serif",
+      background: "linear-gradient(145deg, #f5f6f9 0%, #eceef5 50%, #f2f0e8 100%)",
+      minHeight: "100vh", color: "#1a1a1a",
+    }}>
+      <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+      {/* Header */}
+      <div style={{
+        background: `linear-gradient(135deg, ${G} 0%, ${GD} 100%)`,
+        padding: "32px 24px 24px", color: "#fff",
+        position: "relative", overflow: "hidden",
+      }}>
+        <div style={{ position: "absolute", top: -40, left: -40, width: 200, height: 200, borderRadius: "50%", background: "rgba(255,255,255,0.05)" }} />
+        <div style={{ position: "absolute", bottom: -60, right: -20, width: 160, height: 160, borderRadius: "50%", background: "rgba(197,160,40,0.15)" }} />
+        <div style={{ position: "relative", zIndex: 1, maxWidth: 800, margin: "0 auto" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 8 }}>
+            <img src={SCE_LOGO} alt="SCE Logo" style={{ height: 46, width: "auto", flexShrink: 0, filter: "brightness(0) invert(1)", opacity: 0.95 }} />
+            <div>
+              <div style={{ fontSize: 11, opacity: 0.8, letterSpacing: 1, fontWeight: 500 }}>الهيئة السعودية للمهندسين</div>
+              <h1 style={{ margin: 0, fontSize: 22, fontWeight: 700, lineHeight: 1.3 }}>دليل الامتثال التفاعلي</h1>
+            </div>
+          </div>
+          <p style={{ margin: "12px 0 0", fontSize: 13, opacity: 0.85, lineHeight: 1.7, maxWidth: 560 }}>
+            دليلك الشامل لفهم متطلبات الامتثال في القطاع الهندسي وفقاً لنظام مزاولة المهن الهندسية (إعداد: م. فهد العساف)
+          </p>
+        </div>
+      </div>
+
+      {/* Nav */}
+      <div style={{ background: "#fff", borderBottom: "1px solid #e8e8e8", padding: "0 16px", overflowX: "auto", position: "sticky", top: 0, zIndex: 100 }}>
+        <div style={{ display: "flex", gap: 0, maxWidth: 800, margin: "0 auto", whiteSpace: "nowrap" }}>
+          {tabs.map(tab => (
+            <button key={tab.id} onClick={() => { setActiveTab(tab.id); setSelectedCategory(null); setExpandedItem(null); }}
+              style={{
+                padding: "14px 14px", border: "none", background: "none", cursor: "pointer", fontSize: 12.5,
+                fontWeight: activeTab === tab.id ? 700 : 500, color: activeTab === tab.id ? G : "#888",
+                borderBottom: activeTab === tab.id ? `3px solid ${G}` : "3px solid transparent",
+                transition: "all 0.2s", fontFamily: "inherit", display: "flex", alignItems: "center", gap: 5, flexShrink: 0,
+              }}>
+              <span>{tab.icon}</span> {tab.label}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {/* Content */}
+      <div style={{ maxWidth: 800, margin: "0 auto", padding: "24px 16px 80px" }}>
+
+        {/* HOME */}
+        {activeTab === "home" && (
+          <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+            <Card style={{ background: `linear-gradient(135deg, ${GL} 0%, #fff 100%)`, border: `1px solid ${G}22` }}>
+              <div style={{ display: "flex", gap: 12, alignItems: "flex-start" }}>
+                <div style={{ fontSize: 32 }}>📘</div>
+                <div>
+                  <h3 style={{ margin: "0 0 8px", fontSize: 16, color: G }}>ما هو الامتثال؟</h3>
+                  <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.8, color: "#444" }}>
+                    الامتثال هو الالتزام بالأنظمة واللوائح والتعليمات الصادرة عن الهيئة السعودية للمهندسين. وهو حجر الأساس الذي تقوم عليه الثقة والمصداقية في القطاع الهندسي.
+                  </p>
+                </div>
+              </div>
+            </Card>
+            <h3 style={{ margin: "8px 0 4px", fontSize: 15, fontWeight: 700, color: GD }}>الفئات المستهدفة</h3>
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12 }}>
+              {[{ icon: "👷", label: "مزاولي المهن الهندسية" }, { icon: "🏢", label: "المكاتب والشركات" }, { icon: "🏭", label: "المنشآت" }, { icon: "🎓", label: "الخريجون والطلاب" }, { icon: "🏛️", label: "الجهات الحكومية" }, { icon: "👥", label: "المستفيدون" }].map((item, i) => (
+                <Card key={i} style={{ padding: 16, textAlign: "center" }}>
+                  <div style={{ fontSize: 28, marginBottom: 8 }}>{item.icon}</div>
+                  <div style={{ fontSize: 12.5, fontWeight: 600, color: "#333" }}>{item.label}</div>
+                </Card>
+              ))}
+            </div>
+            <Card style={{ background: `linear-gradient(135deg, ${GOLD}15, ${GOLD}08)`, border: `1px solid ${GOLD}44`, marginTop: 8 }}>
+              <div style={{ textAlign: "center" }}>
+                <div style={{ fontSize: 14, fontWeight: 700, color: "#7a5c00", marginBottom: 6 }}>ابدأ رحلة الامتثال</div>
+                <p style={{ fontSize: 12.5, color: "#8a6d1b", margin: "0 0 12px", lineHeight: 1.7 }}>اختر فئتك من تبويب "رحلة الامتثال" لمعرفة المتطلبات والمخالفات والعقوبات</p>
+                <button onClick={() => setActiveTab("journey")} style={{ background: G, color: "#fff", border: "none", padding: "10px 28px", borderRadius: 10, fontSize: 13, fontWeight: 600, cursor: "pointer", fontFamily: "inherit" }}>🗺️ ابدأ الآن</button>
+              </div>
+            </Card>
+          </div>
+        )}
+
+        {/* JOURNEY - categories */}
+        {activeTab === "journey" && !selectedCategory && (
+          <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
+            <p style={{ fontSize: 14, color: "#666", margin: "0 0 4px", lineHeight: 1.7 }}>اختر الفئة التي تنتمي إليها لمعرفة متطلبات الامتثال:</p>
+            {Object.entries(steps).map(([key, cat]) => {
+              const Illu = cat.Illustration;
+              return (
+                <Card key={key} onClick={() => setSelectedCategory(key)}
+                  style={{ border: `2px solid ${cat.color}22`, padding: 0, overflow: "hidden" }}>
+                  <Illu />
+                  <div style={{ padding: "16px 20px", display: "flex", alignItems: "center", gap: 12 }}>
+                    <div style={{ flex: 1 }}>
+                      <h3 style={{ margin: "0 0 4px", fontSize: 16, color: cat.color }}>{cat.title}</h3>
+                      <p style={{ margin: 0, fontSize: 12.5, color: "#888" }}>{cat.items.length} متطلب امتثال — اضغط لعرض التفاصيل</p>
+                    </div>
+                    <div style={{ fontSize: 20, color: "#ccc" }}>←</div>
+                  </div>
+                </Card>
+              );
+            })}
+          </div>
+        )}
+
+        {/* JOURNEY - detail */}
+        {activeTab === "journey" && selectedCategory && (() => {
+          const cat = steps[selectedCategory];
+          const Illu = cat.Illustration;
+          return (
+            <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+              <button onClick={() => { setSelectedCategory(null); setExpandedItem(null); }}
+                style={{ background: "none", border: "none", cursor: "pointer", fontSize: 13, color: G, fontWeight: 600, fontFamily: "inherit", display: "flex", alignItems: "center", gap: 6, padding: 0, marginBottom: 4 }}>
+                → الرجوع للفئات
+              </button>
+              <div style={{ borderRadius: 16, overflow: "hidden", boxShadow: "0 2px 16px rgba(0,0,0,0.06)" }}>
+                <Illu />
+              </div>
+              <p style={{ margin: "4px 0 0", fontSize: 12, color: "#999" }}>اضغط على أي متطلب لعرض المخالفة والعقوبة</p>
+
+              {cat.items.map((item, idx) => {
+                const isOpen = expandedItem === idx;
+                const ItemIllu = itemIllustrations[selectedCategory]?.[idx];
+                return (
+                  <Card key={idx} onClick={() => setExpandedItem(isOpen ? null : idx)}
+                    style={{ border: isOpen ? `2px solid ${cat.color}44` : "1px solid #eee", padding: 0, overflow: "hidden" }}>
+                    {/* Per-item SVG Illustration */}
+                    <div style={{ padding: "10px 10px 0" }}>
+                      {ItemIllu && <ItemIllu />}
+                    </div>
+                    <div style={{ padding: "14px 18px", display: "flex", alignItems: "flex-start", gap: 12 }}>
+                      <div style={{ width: 36, height: 36, borderRadius: 10, background: `${cat.color}10`, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 18, flexShrink: 0, marginTop: 2 }}>{item.icon}</div>
+                      <div style={{ flex: 1 }}>
+                        <div style={{ fontSize: 13.5, fontWeight: 600, color: "#222", lineHeight: 1.7 }}>{item.req}</div>
+                      </div>
+                      <div style={{ fontSize: 16, color: "#bbb", transform: isOpen ? "rotate(90deg)" : "rotate(0deg)", transition: "transform 0.2s", flexShrink: 0, marginTop: 4 }}>▼</div>
+                    </div>
+                    {isOpen && (
+                      <div style={{ padding: "0 18px 18px", borderTop: "1px solid #f0f0f0" }}>
+                        <div style={{ background: "#FFF3F3", borderRadius: 10, padding: 14, marginTop: 14, border: "1px solid #ffe0e0" }}>
+                          <div style={{ fontSize: 11, fontWeight: 700, color: "#c62828", marginBottom: 6 }}>⚠️ المخالفة</div>
+                          <div style={{ fontSize: 13, color: "#8b1a1a", lineHeight: 1.7 }}>{item.violation}</div>
+                        </div>
+                        <div style={{ background: "#FFF8E1", borderRadius: 10, padding: 14, marginTop: 10, border: "1px solid #ffe082" }}>
+                          <div style={{ fontSize: 11, fontWeight: 700, color: "#e65100", marginBottom: 6 }}>💰 العقوبة</div>
+                          <div style={{ fontSize: 13, color: "#7f3800", lineHeight: 1.7 }}>{item.penalty}</div>
+                        </div>
+                      </div>
+                    )}
+                  </Card>
+                );
+              })}
+            </div>
+          );
+        })()}
+
+        {/* GRADES */}
+        {activeTab === "grades" && (
+          <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+            <p style={{ fontSize: 14, color: "#666", margin: 0, lineHeight: 1.7 }}>يُحدد التصنيف المهني بناءً على طبيعة المهام والمسؤوليات الفعلية:</p>
+            {classifications.map((grade, i) => (
+              <Card key={i} style={{ border: `2px solid ${grade.color}33`, overflow: "hidden", padding: 0 }}>
+                <div style={{ background: `${grade.color}10`, padding: "16px 20px", display: "flex", alignItems: "center", gap: 12 }}>
+                  <span style={{ fontSize: 30 }}>{grade.icon}</span>
+                  <h3 style={{ margin: 0, fontSize: 18, color: grade.color, fontWeight: 700 }}>{grade.grade}</h3>
+                </div>
+                <div style={{ padding: "14px 20px" }}>
+                  <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.8, color: "#444" }}>{grade.desc}</p>
+                </div>
+              </Card>
+            ))}
+          </div>
+        )}
+
+        {/* INSPECTION */}
+        {activeTab === "inspection" && (
+          <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+            <p style={{ fontSize: 14, color: "#666", margin: "0 0 8px", lineHeight: 1.7 }}>صلاحيات مأمور الضبط المعتمد من الهيئة:</p>
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12 }}>
+              {inspectionPowers.map((p, i) => (
+                <Card key={i} style={{ padding: 18, textAlign: "center" }}>
+                  <div style={{ fontSize: 28, marginBottom: 10 }}>{p.icon}</div>
+                  <h4 style={{ margin: "0 0 6px", fontSize: 13.5, color: GD, fontWeight: 700 }}>{p.title}</h4>
+                  <p style={{ margin: 0, fontSize: 12, color: "#777", lineHeight: 1.6 }}>{p.desc}</p>
+                </Card>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* FAQ */}
+        {activeTab === "faq" && (
+          <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+            <p style={{ fontSize: 14, color: "#666", margin: "0 0 8px", lineHeight: 1.7 }}>أبرز الأسئلة الشائعة حول نظام مزاولة المهن الهندسية:</p>
+            {faqs.map((faq, i) => {
+              const isOpen = expandedFaq === i;
+              return (
+                <Card key={i} onClick={() => setExpandedFaq(isOpen ? null : i)}
+                  style={{ padding: 0, border: isOpen ? `2px solid ${G}33` : "1px solid #eee", overflow: "hidden" }}>
+                  <div style={{ padding: "14px 18px", display: "flex", alignItems: "center", gap: 10, background: isOpen ? `${G}06` : "transparent" }}>
+                    <div style={{ width: 28, height: 28, borderRadius: 8, background: isOpen ? G : "#eee", color: isOpen ? "#fff" : "#999", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 13, fontWeight: 700, flexShrink: 0 }}>{i + 1}</div>
+                    <div style={{ flex: 1, fontSize: 13.5, fontWeight: 600, color: isOpen ? G : "#333", lineHeight: 1.6 }}>{faq.q}</div>
+                    <div style={{ fontSize: 14, color: "#ccc", transform: isOpen ? "rotate(90deg)" : "rotate(0deg)", transition: "transform 0.2s", flexShrink: 0 }}>▼</div>
+                  </div>
+                  {isOpen && (
+                    <div style={{ padding: "0 18px 16px", borderTop: "1px solid #f0f0f0" }}>
+                      <p style={{ margin: "14px 0 0", fontSize: 13.5, lineHeight: 1.9, color: "#555", paddingRight: 38 }}>{faq.a}</p>
+                    </div>
+                  )}
+                </Card>
+              );
+            })}
+          </div>
+        )}
+      </div>
+
+      {/* Footer */}
+      <div style={{ background: GD, color: "rgba(255,255,255,0.7)", padding: "20px 24px", textAlign: "center", fontSize: 12, lineHeight: 1.8 }}>
+        <div style={{ fontWeight: 600, color: "#fff", marginBottom: 4 }}>الهيئة السعودية للمهندسين — م. فهد العساف</div>
+        <div>www.saudieng.sa | 9200 20820</div>
+      </div>
+    </div>
+  );
+}
+
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(React.createElement(ComplianceGuide));
+    </script>
+</body>
+</html>
